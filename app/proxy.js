@@ -13,6 +13,7 @@ export function proxy(request) {
     method: request.method,
     path: request.nextUrl.pathname,
     ip: request.headers.get('x-real-ip'),
+    xff: request.headers.get('x-forwarded-for'),   // what Next.js receives: Nginx must send the real address
     id: request.headers.get('x-bench-id'),
   };
   try { appendFileSync(LOG, JSON.stringify(line) + '\n'); } catch { /* the bench still serves if the log is missing */ }

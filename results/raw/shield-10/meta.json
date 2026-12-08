@@ -1,12 +1,13 @@
 {
  "run": "shield-10",
+ "scenario": "storm",
  "variant": "shield",
  "spread": 10,
  "rate": 20.0,
  "duration": 90.0,
  "seed": 7,
- "started": 1796742181.0050018,
- "ended": 1796742279.364656,
+ "started": 1796745642.3680782,
+ "ended": 1796745743.9351082,
  "families": {
   "unknown-host": 0.15,
   "known-probe": 0.35,
@@ -30,6 +31,7 @@
    "10.77.50.12"
   ],
   "shared_address": "10.77.60.1",
+  "shared_errors_address": "10.77.61.1",
   "verified_crawler": "10.77.66.7",
   "fake_crawler": "10.77.70.9"
  }

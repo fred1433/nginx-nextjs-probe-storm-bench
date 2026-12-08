@@ -1,12 +1,13 @@
 {
  "run": "shield-njs-100",
+ "scenario": "storm",
  "variant": "shield-njs",
  "spread": 100,
  "rate": 20.0,
  "duration": 90.0,
  "seed": 7,
- "started": 1796742607.046353,
- "ended": 1796742705.088615,
+ "started": 1796746062.3429847,
+ "ended": 1796746162.4052002,
  "families": {
   "unknown-host": 0.15,
   "known-probe": 0.35,
@@ -30,6 +31,7 @@
    "10.77.50.12"
   ],
   "shared_address": "10.77.60.1",
+  "shared_errors_address": "10.77.61.1",
   "verified_crawler": "10.77.66.7",
   "fake_crawler": "10.77.70.9"
  }

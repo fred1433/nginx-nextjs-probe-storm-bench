@@ -9,6 +9,9 @@ results of one run under /results/raw/<run>/:
   meta.json           the parameters of the run
 
 usage: replay.py --run <id> --variant <name> --spread <addresses> [--rate 20] [--duration 90] [--seed 7]
+       replay.py --run <id> --variant <name> --scenario shared-errors [--duration 60]
+         no storm: one address shared by a device that makes errors and probes on client A, and by
+         visitors who browse and send the form on client B (and one on client A)
 """
 import argparse, asyncio, gzip, json, os, random, re, string, subprocess, time, zlib
 
@@ -68,6 +71,7 @@ ACME_TOKEN = 'bench-token.9f2c7a'
 
 VISITORS = [f'10.77.50.{i}' for i in range(1, 13)]   # twelve visitors, a few seconds between pages
 NAT = '10.77.60.1'            # one address shared by several viewers
+SHARED_ERR = '10.77.61.1'     # shared-errors scenario: one address, a device making errors and probes, and visitors
 CRAWLER = '10.77.66.7'        # inside the bench's verified-crawler range (nginx/common/crawlers.bench.conf)
 FAKE_CRAWLER = '10.77.70.9'   # Googlebot user agent, address outside any crawler range
 
@@ -289,6 +293,37 @@ class Run:
             await asyncio.sleep(rnd.uniform(1.5, 3.0))
         return out
 
+    # ---- shared-errors scenario: everything below comes from the same address, SHARED_ERR
+    async def noisy_device(self):
+        """On client A: a tab left open after a deploy asking for old script chunks, broken images, pages that no
+        longer exist; and, 25 seconds in, two probe requests (a compromised device or a scanner on the same network)."""
+        rnd = random.Random(f'{self.a.seed}-noisy')
+        host, hdr = 'client-a.test', BROWSERS[0]
+        t0, k, probes = time.time(), 0, ['/.git/config', '/wp-login.php']
+        while time.time() < self.stop_at:
+            if probes and time.time() - t0 >= 25 + 3 * (2 - len(probes)):
+                await self.send(SHARED_ERR, 'GET', host, probes.pop(0), hdr, 'noise', family='probe')
+            await self.send(SHARED_ERR, 'GET', host, f'/_next/static/chunks/app-{token(rnd, 8)}.js',
+                            {**hdr, 'Sec-Fetch-Dest': 'script', 'Sec-Fetch-Mode': 'no-cors'}, 'noise', family='stale-chunk')
+            await asyncio.sleep(0.5)
+            await self.send(SHARED_ERR, 'GET', host, f'/brand/old-banner-{k % 4 + 1}.png', {**hdr, 'Sec-Fetch-Dest': 'image'},
+                            'noise', family='broken-image')
+            await asyncio.sleep(0.5)
+            await self.send(SHARED_ERR, 'GET', host, f'/watch/retired-{k}', hdr, 'noise', family='missing-page')
+            await asyncio.sleep(0.5)
+            k += 1
+
+    async def shared_visitor(self, k, host):
+        rnd = random.Random(f'{self.a.seed}-shared-{k}')
+        out, i = [], k
+        while time.time() < self.stop_at:
+            t = time.time()
+            out.append(await self.journey(['navigation', 'form'][i % 2], SHARED_ERR, host, BROWSERS[k % len(BROWSERS)], rnd))
+            out[-1].update(journey='shared-errors', kind=['navigation', 'form'][i % 2], t0=round(t, 3))
+            i += 1
+            await asyncio.sleep(rnd.uniform(1.5, 3.0))
+        return out
+
     async def crawler(self, src, label):
         out = []
         hdr = {'User-Agent': GOOGLEBOT_UA, 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
@@ -317,6 +352,10 @@ class Run:
         probes = [l.strip() for l in open(os.path.join(os.path.dirname(__file__), 'probes.txt')) if l.startswith('/')]
         self.stop_at = time.time() + self.a.duration
         t_start = time.time()
+        if self.a.scenario == 'shared-errors':
+            res = await asyncio.gather(self.noisy_device(), self.shared_visitor(0, 'client-b.test'),
+                                       self.shared_visitor(1, 'client-b.test'), self.shared_visitor(2, 'client-a.test'))
+            return t_start, time.time(), [j for r in res[1:] for j in r]
         legit = [self.visitor(ip, i) for i, ip in enumerate(VISITORS)] + [self.nat_viewer(k) for k in range(3)] + \
                 [self.crawler(CRAWLER, 'verified-crawler'), self.crawler(FAKE_CRAWLER, 'fake-crawler')]
         results = await asyncio.gather(self.storm(probes), *legit)
@@ -355,14 +394,15 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument('--run', required=True)
     p.add_argument('--variant', required=True)
-    p.add_argument('--spread', type=int, required=True, help='number of storm source addresses')
+    p.add_argument('--scenario', choices=['storm', 'shared-errors'], default='storm')
+    p.add_argument('--spread', type=int, default=0, help='number of storm source addresses (storm scenario)')
     p.add_argument('--rate', type=float, default=20.0, help='storm requests per second')
     p.add_argument('--duration', type=float, default=90.0, help='seconds')
     p.add_argument('--seed', type=int, default=7)
     a = p.parse_args()
-    if not 1 <= a.spread <= 1000:
+    if a.scenario == 'storm' and not 1 <= a.spread <= 1000:
         p.error('--spread must be between 1 and 1000')
-    add_addresses(attack_ips(a.spread) + VISITORS + [NAT, CRAWLER, FAKE_CRAWLER])
+    add_addresses(attack_ips(a.spread) + VISITORS + [NAT, SHARED_ERR, CRAWLER, FAKE_CRAWLER])
     run = Run(a)
     t_start, t_end, journeys = asyncio.run(run.main())
     time.sleep(2)   # let both logs flush
@@ -372,9 +412,10 @@ def main():
     write_gz(f'{out}/journeys.jsonl.gz', journeys)
     write_gz(f'{out}/next-hits.jsonl.gz', collect('/runtime/next-hits.jsonl', a.run, t_start))
     write_gz(f'{out}/access.jsonl.gz', collect('/runtime/access.jsonl', a.run, t_start))
-    meta = {'run': a.run, 'variant': a.variant, 'spread': a.spread, 'rate': a.rate, 'duration': a.duration, 'seed': a.seed,
+    meta = {'run': a.run, 'scenario': a.scenario, 'variant': a.variant, 'spread': a.spread, 'rate': a.rate, 'duration': a.duration, 'seed': a.seed,
             'started': t_start, 'ended': t_end, 'families': dict(FAMILIES),
-            'legit_sources': {'visitors': VISITORS, 'shared_address': NAT, 'verified_crawler': CRAWLER, 'fake_crawler': FAKE_CRAWLER}}
+            'legit_sources': {'visitors': VISITORS, 'shared_address': NAT, 'shared_errors_address': SHARED_ERR,
+                              'verified_crawler': CRAWLER, 'fake_crawler': FAKE_CRAWLER}}
     with open(f'{out}/meta.json', 'w') as f:
         json.dump(meta, f, indent=1)
     storm = [r for r in run.sent if r['kind'] == 'storm']

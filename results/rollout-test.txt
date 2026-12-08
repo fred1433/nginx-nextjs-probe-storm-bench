@@ -1,13 +1,42 @@
 Output of ./tools/test_rollout.sh on nginx 1.31.10, 2026-12-08
   PASS before: probe reaches the app (200)
   nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS ACME before any ban, known domain: token served (token-95fd4f965629)
+  PASS ACME before any ban, unknown domain: token served (token-95fd4f965629)
   PASS observe: probe still answered (200)
+  PASS observe: second probe still answered (200)
   PASS observe: unknown host still answered (200)
+  PASS observe: the probing address is still answered on a real page (200)
+  PASS observe: the log marks the probe and the would-be refusal (1)
   nginx: configuration file /etc/nginx/nginx.conf test is successful
-  PASS block: probe closed (444, no answer) (000)
-  PASS block: unknown host closed (000)
-  PASS block: ACME challenge on an unknown host still served (200)
-  PASS block: the address that probed is now refused on a real page (000)
+  PASS static block: probe closed (444, no answer) (000)
+  PASS static block: unknown host closed (000)
+  PASS static block: ACME on an unknown host still served, right token (token-95fd4f965629)
+  PASS static block, memory observing: the probing address is answered (200)
+  PASS generic patterns off: a root archive reaches the app (200)
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS generic patterns on: a root archive is closed (000)
+  PASS generic patterns on: a compressed sitemap reaches the app (200)
+  PASS generic patterns on: a compressed sitemap index reaches the app (200)
+  PASS forged X-Forwarded-For: Next.js receives the real address (app xff=127.0.0.1)
+  PASS trusted load balancer: Next.js receives the client address it gave (app xff=198.51.100.4)
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS memory block: the address scored while observing is refused at once (000)
+  PASS memory block: same address, other client domain, answered (200)
+  PASS ACME after the ban, known domain, banned address: token served (token-95fd4f965629)
+  PASS ACME after the ban, unknown domain, banned address: token served (token-95fd4f965629)
+  PASS ACME after the ban, known domain, missing token: local 404 (404)
+  PASS 80 not-found chunks and images plus 40 image requests: not counted, address answered (200)
+  PASS ... and not marked (0)
+  PASS 35 page not-found answers, 404 trigger off: address answered (200)
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS 404 trigger on: the same address is refused (000)
+  PASS 404 trigger on: same address, other client domain, answered (200)
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS window: 20 then 11 not-found pages in two windows, not refused (200)
+  PASS window: 30 not-found pages in one window, refused (000)
+  PASS IPv6: another address of the same /64 is refused (000)
+  PASS IPv6: an address of another /64 is answered (200)
   nginx: configuration file /etc/nginx/nginx.conf test is successful
   PASS observe again: the banned address is answered (200)
   PASS observe again: probe answered (200)

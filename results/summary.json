@@ -58,6 +58,33 @@
    "sequence": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
    "per_second": {
     "storm_sent": [
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
      20,
      20,
      19,
@@ -68,25 +95,21 @@
      19,
      21,
      20,
-     19,
-     21,
      20,
      19,
-     21,
      20,
-     20,
-     20,
-     19,
      21,
      19,
      21,
      20,
      19,
+     20,
      21,
+     19,
+     21,
+     19,
      20,
-     20,
-     20,
-     20,
+     21,
      19,
      21,
      20,
@@ -100,30 +123,14 @@
      20,
      21,
      20,
+     19,
      20,
-     20,
+     21,
      19,
      21,
-     20,
      19,
-     21,
-     20,
-     19,
-     21,
      20,
      20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     21,
-     20,
-     19,
      20,
      21,
      19,
@@ -135,15 +142,8 @@
      21,
      20,
      20,
-     20,
-     20,
-     20,
      19,
      21,
-     20,
-     20,
-     20,
-     20,
      20,
      20,
      20,
@@ -151,6 +151,17 @@
     ],
     "storm_reached_next": [
      19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
      21,
      19,
      20,
@@ -159,48 +170,39 @@
      20,
      19,
      21,
-     20,
      19,
-     21,
      20,
-     19,
-     21,
      20,
+     20,
+     21,
      20,
      19,
      20,
      21,
      19,
-     21,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
      20,
      21,
-     20,
-     20,
-     20,
      19,
      20,
+     18,
+     22,
+     18,
+     23,
+     18,
+     21,
      21,
      19,
      21,
      20,
      19,
+     20,
+     21,
+     19,
+     20,
+     20,
+     20,
+     20,
+     20,
      21,
      20,
      20,
@@ -209,10 +211,8 @@
      20,
      20,
      20,
-     20,
-     20,
-     20,
      19,
+     20,
      21,
      20,
      19,
@@ -225,19 +225,19 @@
      20,
      20,
      21,
-     20,
-     20,
-     20,
-     20,
-     20,
+     19,
+     21,
      19,
      21,
      20,
-     20,
-     20,
-     20,
-     20,
-     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
      20,
      20
     ]
@@ -272,16 +272,16 @@
      }
     },
     "missing-page": {
-     "run": 48,
-     "ok": 48,
+     "run": 47,
+     "ok": 47,
      "by_host": {
       "client-a.test": {
        "run": 24,
        "ok": 24
       },
       "client-b.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
       }
      }
     },
@@ -300,12 +300,12 @@
      }
     },
     "broken-images": {
-     "run": 48,
-     "ok": 48,
+     "run": 47,
+     "ok": 47,
      "by_host": {
       "client-a.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
       },
       "client-b.test": {
        "run": 24,
@@ -314,53 +314,57 @@
      }
     },
     "shared-address": {
-     "run": 114,
-     "ok": 114,
+     "run": 108,
+     "ok": 108,
      "by_host": {
       "client-a.test": {
-       "run": 56,
-       "ok": 56
+       "run": 54,
+       "ok": 54
       },
       "client-b.test": {
-       "run": 58,
-       "ok": 58
+       "run": 54,
+       "ok": 54
       }
      }
     },
     "verified-crawler": {
-     "run": 16,
-     "ok": 16,
+     "run": 14,
+     "ok": 14,
      "by_host": {
       "client-a.test": {
-       "run": 8,
-       "ok": 8
+       "run": 7,
+       "ok": 7
       },
       "client-b.test": {
-       "run": 8,
-       "ok": 8
+       "run": 7,
+       "ok": 7
       }
      }
     }
    },
    "legit_total": {
-    "run": 369,
-    "ok": 369
+    "run": 359,
+    "ok": 359
    },
    "legit_failed_steps": {},
    "fake_crawler": {
-    "requests": 408,
+    "requests": 357,
     "refused_after_requests": null,
-    "refused_after_seconds": null
+    "refused_after_seconds": null,
+    "marked_after_requests": null,
+    "marked_reason": null
    },
    "forged_xff": {
     "sent": 93,
     "logged": 93,
     "kept_real_address": 93,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 93,
+    "next_received_real_address": 93
    },
    "ban": null,
    "legit_requests": {
-    "sent": 1950,
+    "sent": 1855,
     "refused_or_limited": 0
    }
   },
@@ -457,25 +461,15 @@
      19,
      21,
      20,
-     20,
-     20,
-     19,
-     21,
-     20,
      19,
      21,
      19,
      21,
+     19,
      20,
-     20,
-     20,
+     21,
      19,
      21,
-     20,
-     19,
-     21,
-     20,
-     20,
      20,
      20,
      20,
@@ -489,20 +483,30 @@
      20,
      20,
      20,
+     20,
+     20,
+     20,
      19,
      21,
      20,
      20,
      20,
      20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
      19,
      21,
      20,
      20,
      20,
+     19,
      20,
-     20,
-     20,
+     21,
      19,
      20,
      21,
@@ -541,33 +545,23 @@
      21,
      19,
      21,
-     20,
-     20,
-     20,
-     19,
-     21,
-     19,
-     21,
-     20,
-     20,
-     19,
-     20,
-     21,
+     18,
+     22,
      20,
      19,
      21,
      19,
+     20,
      21,
-     20,
-     20,
-     20,
      19,
      21,
-     20,
      19,
      21,
+     19,
      20,
-     20,
+     21,
+     19,
+     21,
      20,
      20,
      20,
@@ -584,25 +578,35 @@
      19,
      21,
      20,
-     20,
-     20,
      19,
-     14,
-     26,
      21,
-     20,
      20,
      20,
      20,
      20,
      19,
      20,
+     20,
+     20,
+     21,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     18,
+     21,
      21,
      19,
      20,
+     21,
+     19,
+     21,
+     19,
      20,
      21,
-     20,
      20
     ]
    },
@@ -636,16 +640,16 @@
      }
     },
     "missing-page": {
-     "run": 48,
-     "ok": 48,
+     "run": 47,
+     "ok": 47,
      "by_host": {
       "client-a.test": {
        "run": 24,
        "ok": 24
       },
       "client-b.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
       }
      }
     },
@@ -678,16 +682,16 @@
      }
     },
     "shared-address": {
-     "run": 114,
-     "ok": 114,
+     "run": 111,
+     "ok": 111,
      "by_host": {
       "client-a.test": {
        "run": 56,
        "ok": 56
       },
       "client-b.test": {
-       "run": 58,
-       "ok": 58
+       "run": 55,
+       "ok": 55
       }
      }
     },
@@ -707,24 +711,28 @@
     }
    },
    "legit_total": {
-    "run": 369,
-    "ok": 369
+    "run": 365,
+    "ok": 365
    },
    "legit_failed_steps": {},
    "fake_crawler": {
     "requests": 408,
     "refused_after_requests": null,
-    "refused_after_seconds": null
+    "refused_after_seconds": null,
+    "marked_after_requests": null,
+    "marked_reason": null
    },
    "forged_xff": {
     "sent": 92,
     "logged": 92,
     "kept_real_address": 92,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 92,
+    "next_received_real_address": 92
    },
    "ban": null,
    "legit_requests": {
-    "sent": 1950,
+    "sent": 1930,
     "refused_or_limited": 0
    }
   },
@@ -806,35 +814,6 @@
      20,
      20,
      20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     19,
-     21,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
      19,
      21,
      19,
@@ -844,21 +823,21 @@
      21,
      20,
      20,
+     19,
+     21,
+     20,
+     20,
      20,
      20,
      20,
      19,
-     21,
      20,
+     21,
      19,
      20,
+     20,
      21,
      20,
-     19,
-     21,
-     20,
-     19,
-     21,
      20,
      20,
      20,
@@ -875,11 +854,40 @@
      20,
      20,
      20,
-     19
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20
     ],
     "storm_reached_next": [
-     20,
-     20,
+     19,
+     21,
      20,
      20,
      20,
@@ -894,32 +902,32 @@
      21,
      19,
      21,
+     16,
+     22,
+     22,
+     20,
+     17,
+     7,
+     23,
+     10,
+     10,
+     12,
+     16,
+     18,
+     30,
+     43,
+     34,
      20,
      20,
-     19,
-     21,
-     20,
-     19,
-     21,
-     19,
-     19,
-     21,
-     21,
      20,
      20,
-     19,
+     20,
+     18,
      21,
+     20,
      18,
      22,
      20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     19,
-     21,
-     19,
      21,
      20,
      20,
@@ -942,16 +950,16 @@
      19,
      21,
      20,
-     19,
      20,
-     20,
-     21,
      19,
      21,
      20,
      19,
      21,
      20,
+     19,
+     21,
+     20,
      20,
      20,
      20,
@@ -960,11 +968,11 @@
      21,
      19,
      20,
-     21,
-     19,
-     21,
      20,
      20,
+     21,
+     18,
+     22,
      19,
      21,
      19
@@ -972,123 +980,127 @@
    },
    "legit": {
     "navigation": {
-     "run": 47,
-     "ok": 47,
+     "run": 43,
+     "ok": 43,
      "by_host": {
       "client-a.test": {
-       "run": 24,
-       "ok": 24
+       "run": 22,
+       "ok": 22
       },
       "client-b.test": {
-       "run": 23,
-       "ok": 23
+       "run": 21,
+       "ok": 21
       }
      }
     },
     "form": {
-     "run": 49,
-     "ok": 49,
-     "by_host": {
-      "client-a.test": {
-       "run": 25,
-       "ok": 25
-      },
-      "client-b.test": {
-       "run": 24,
-       "ok": 24
-      }
-     }
-    },
-    "missing-page": {
-     "run": 48,
-     "ok": 48,
-     "by_host": {
-      "client-a.test": {
-       "run": 24,
-       "ok": 24
-      },
-      "client-b.test": {
-       "run": 24,
-       "ok": 24
-      }
-     }
-    },
-    "well-known": {
-     "run": 47,
-     "ok": 47,
+     "run": 46,
+     "ok": 46,
      "by_host": {
       "client-a.test": {
        "run": 23,
        "ok": 23
       },
       "client-b.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "missing-page": {
+     "run": 45,
+     "ok": 45,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 22,
+       "ok": 22
+      }
+     }
+    },
+    "well-known": {
+     "run": 44,
+     "ok": 44,
+     "by_host": {
+      "client-a.test": {
+       "run": 22,
+       "ok": 22
+      },
+      "client-b.test": {
+       "run": 22,
+       "ok": 22
       }
      }
     },
     "broken-images": {
-     "run": 48,
-     "ok": 48,
+     "run": 44,
+     "ok": 44,
      "by_host": {
       "client-a.test": {
-       "run": 24,
-       "ok": 24
+       "run": 21,
+       "ok": 21
       },
       "client-b.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
       }
      }
     },
     "shared-address": {
-     "run": 111,
-     "ok": 111,
+     "run": 97,
+     "ok": 97,
      "by_host": {
       "client-a.test": {
-       "run": 56,
-       "ok": 56
+       "run": 48,
+       "ok": 48
       },
       "client-b.test": {
-       "run": 55,
-       "ok": 55
+       "run": 49,
+       "ok": 49
       }
      }
     },
     "verified-crawler": {
-     "run": 16,
-     "ok": 16,
+     "run": 14,
+     "ok": 14,
      "by_host": {
       "client-a.test": {
-       "run": 8,
-       "ok": 8
+       "run": 7,
+       "ok": 7
       },
       "client-b.test": {
-       "run": 8,
-       "ok": 8
+       "run": 7,
+       "ok": 7
       }
      }
     }
    },
    "legit_total": {
-    "run": 366,
-    "ok": 366
+    "run": 333,
+    "ok": 333
    },
    "legit_failed_steps": {},
    "fake_crawler": {
-    "requests": 408,
+    "requests": 357,
     "refused_after_requests": null,
-    "refused_after_seconds": null
+    "refused_after_seconds": null,
+    "marked_after_requests": null,
+    "marked_reason": null
    },
    "forged_xff": {
     "sent": 92,
     "logged": 92,
     "kept_real_address": 92,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 92,
+    "next_received_real_address": 92
    },
    "ban": null,
    "legit_requests": {
-    "sent": 1932,
+    "sent": 1731,
     "refused_or_limited": 0
    }
   },
@@ -1170,35 +1182,14 @@
      20,
      19,
      21,
-     20,
-     20,
      19,
-     20,
      21,
-     20,
-     20,
-     20,
      20,
      19,
      21,
      20,
      20,
      20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     19,
-     21,
      20,
      19,
      21,
@@ -1209,6 +1200,27 @@
      20,
      20,
      20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     18,
+     23,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
      20,
      20,
      20,
@@ -1221,8 +1233,8 @@
      19,
      21,
      20,
-     19,
-     21,
+     20,
+     20,
      19,
      21,
      20,
@@ -1256,8 +1268,8 @@
      14,
      8,
      12,
-     14,
-     11,
+     15,
+     10,
      9,
      5,
      13,
@@ -1268,18 +1280,18 @@
      10,
      12,
      10,
-     7,
-     11,
-     11,
+     6,
      12,
+     10,
+     13,
      10,
      7,
      15,
      10,
      12,
-     11,
+     9,
      13,
-     7,
+     9,
      7,
      13,
      9,
@@ -1289,17 +1301,17 @@
      9,
      7,
      9,
-     6,
-     11,
-     12,
+     4,
+     10,
+     15,
      14,
      8,
      9,
      8,
      12,
      13,
-     14,
-     13,
+     11,
+     16,
      13,
      10,
      12,
@@ -1350,30 +1362,30 @@
      }
     },
     "form": {
-     "run": 49,
-     "ok": 49,
+     "run": 48,
+     "ok": 48,
      "by_host": {
       "client-a.test": {
        "run": 25,
        "ok": 25
       },
       "client-b.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
       }
      }
     },
     "missing-page": {
-     "run": 48,
-     "ok": 48,
+     "run": 47,
+     "ok": 47,
      "by_host": {
       "client-a.test": {
        "run": 24,
        "ok": 24
       },
       "client-b.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
       }
      }
     },
@@ -1392,30 +1404,30 @@
      }
     },
     "broken-images": {
-     "run": 48,
-     "ok": 48,
+     "run": 47,
+     "ok": 47,
      "by_host": {
       "client-a.test": {
        "run": 24,
        "ok": 24
       },
       "client-b.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
       }
      }
     },
     "shared-address": {
-     "run": 112,
-     "ok": 112,
+     "run": 110,
+     "ok": 110,
      "by_host": {
       "client-a.test": {
-       "run": 56,
-       "ok": 56
+       "run": 55,
+       "ok": 55
       },
       "client-b.test": {
-       "run": 56,
-       "ok": 56
+       "run": 55,
+       "ok": 55
       }
      }
     },
@@ -1435,24 +1447,38 @@
     }
    },
    "legit_total": {
-    "run": 367,
-    "ok": 367
+    "run": 362,
+    "ok": 362
    },
    "legit_failed_steps": {},
    "fake_crawler": {
     "requests": 408,
     "refused_after_requests": null,
-    "refused_after_seconds": null
+    "refused_after_seconds": null,
+    "marked_after_requests": 149,
+    "marked_reason": "not-found"
    },
    "forged_xff": {
     "sent": 93,
     "logged": 93,
     "kept_real_address": 93,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 43,
+    "next_received_real_address": 43
    },
-   "ban": null,
+   "ban": {
+    "addresses": 10,
+    "banned": 10,
+    "refusing": false,
+    "by_reason": {
+     "signature": 10
+    },
+    "median_seconds": 2.5,
+    "p90_seconds": 4.5,
+    "note": "the address memory only observes here: \"banned\" means \"would have been refused\""
+   },
    "legit_requests": {
-    "sent": 1938,
+    "sent": 1916,
     "refused_or_limited": 0
    }
   },
@@ -1526,21 +1552,14 @@
      21,
      20,
      19,
-     20,
      21,
+     20,
      19,
      21,
      19,
      20,
      21,
      20,
-     20,
-     20,
-     20,
-     19,
-     21,
-     19,
-     21,
      20,
      20,
      20,
@@ -1548,11 +1567,8 @@
      21,
      19,
      21,
-     19,
-     21,
      20,
-     19,
-     21,
+     20,
      20,
      19,
      21,
@@ -1566,10 +1582,13 @@
      20,
      19,
      21,
+     19,
+     21,
      20,
      20,
      20,
-     20,
+     19,
+     21,
      20,
      19,
      21,
@@ -1586,23 +1605,30 @@
      20,
      20,
      20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
      19,
      20,
      21,
      20,
      20,
      20,
-     20,
-     19,
-     21,
      19,
      20,
      21,
      19,
+     20,
      21,
      19,
      21,
+     19,
      20,
+     21,
      20
     ],
     "storm_reached_next": [
@@ -1618,8 +1644,8 @@
      13,
      14,
      11,
-     10,
-     12,
+     11,
+     11,
      15,
      9,
      6,
@@ -1639,9 +1665,9 @@
      10,
      8,
      14,
-     9,
+     10,
      11,
-     14,
+     13,
      11,
      7,
      8,
@@ -1651,16 +1677,16 @@
      10,
      12,
      8,
-     9,
-     7,
+     8,
+     8,
      9,
      10,
      13,
      12,
      9,
      9,
-     9,
-     13,
+     8,
+     14,
      11,
      14,
      14,
@@ -1682,12 +1708,12 @@
      9,
      10,
      8,
-     12,
+     14,
+     8,
+     8,
      10,
-     9,
-     9,
+     10,
      11,
-     10,
      13,
      11,
      11,
@@ -1770,16 +1796,16 @@
      }
     },
     "shared-address": {
-     "run": 111,
-     "ok": 111,
+     "run": 113,
+     "ok": 113,
      "by_host": {
       "client-a.test": {
        "run": 56,
        "ok": 56
       },
       "client-b.test": {
-       "run": 55,
-       "ok": 55
+       "run": 57,
+       "ok": 57
       }
      }
     },
@@ -1799,24 +1825,38 @@
     }
    },
    "legit_total": {
-    "run": 366,
-    "ok": 366
+    "run": 368,
+    "ok": 368
    },
    "legit_failed_steps": {},
    "fake_crawler": {
     "requests": 408,
     "refused_after_requests": null,
-    "refused_after_seconds": null
+    "refused_after_seconds": null,
+    "marked_after_requests": 73,
+    "marked_reason": "not-found"
    },
    "forged_xff": {
     "sent": 92,
     "logged": 92,
     "kept_real_address": 92,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 43,
+    "next_received_real_address": 43
    },
-   "ban": null,
+   "ban": {
+    "addresses": 100,
+    "banned": 99,
+    "refusing": false,
+    "by_reason": {
+     "signature": 99
+    },
+    "median_seconds": 20.0,
+    "p90_seconds": 45.0,
+    "note": "the address memory only observes here: \"banned\" means \"would have been refused\""
+   },
    "legit_requests": {
-    "sent": 1932,
+    "sent": 1944,
     "refused_or_limited": 0
    }
   },
@@ -1887,6 +1927,33 @@
      21,
      19,
      21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
      19,
      20,
      21,
@@ -1900,33 +1967,6 @@
      20,
      20,
      20,
-     20,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     19,
-     21,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
      19,
      21,
      19,
@@ -1937,13 +1977,13 @@
      20,
      20,
      20,
-     19,
-     21,
+     20,
+     20,
      19,
      21,
      20,
-     19,
      20,
+     19,
      21,
      20,
      19,
@@ -1965,9 +2005,9 @@
      21,
      20,
      20,
-     19,
-     21,
-     19
+     20,
+     20,
+     20
     ],
     "storm_reached_next": [
      11,
@@ -1979,8 +2019,8 @@
      8,
      9,
      12,
-     14,
-     12,
+     15,
+     11,
      10,
      12,
      14,
@@ -1991,13 +2031,13 @@
      10,
      7,
      7,
-     11,
-     10,
+     12,
+     9,
      13,
-     7,
      8,
-     11,
-     13,
+     7,
+     12,
+     12,
      10,
      10,
      9,
@@ -2010,8 +2050,8 @@
      8,
      12,
      10,
-     11,
-     11,
+     12,
+     10,
      12,
      10,
      7,
@@ -2021,23 +2061,23 @@
      13,
      12,
      9,
-     7,
      8,
+     7,
      14,
      12,
      14,
      14,
-     13,
+     14,
+     8,
+     12,
+     12,
      9,
      11,
-     13,
-     9,
-     11,
      7,
      7,
      13,
-     7,
-     15,
+     8,
+     14,
      9,
      8,
      12,
@@ -2046,8 +2086,8 @@
      8,
      9,
      12,
-     11,
-     8,
+     10,
+     9,
      9,
      9,
      12,
@@ -2106,12 +2146,12 @@
      }
     },
     "well-known": {
-     "run": 47,
-     "ok": 47,
+     "run": 48,
+     "ok": 48,
      "by_host": {
       "client-a.test": {
-       "run": 23,
-       "ok": 23
+       "run": 24,
+       "ok": 24
       },
       "client-b.test": {
        "run": 24,
@@ -2120,67 +2160,81 @@
      }
     },
     "broken-images": {
-     "run": 47,
-     "ok": 47,
+     "run": 48,
+     "ok": 48,
      "by_host": {
       "client-a.test": {
        "run": 24,
        "ok": 24
       },
       "client-b.test": {
-       "run": 23,
-       "ok": 23
+       "run": 24,
+       "ok": 24
       }
      }
     },
     "shared-address": {
-     "run": 106,
-     "ok": 106,
+     "run": 114,
+     "ok": 114,
      "by_host": {
       "client-a.test": {
-       "run": 53,
-       "ok": 53
+       "run": 56,
+       "ok": 56
       },
       "client-b.test": {
-       "run": 53,
-       "ok": 53
+       "run": 58,
+       "ok": 58
       }
      }
     },
     "verified-crawler": {
-     "run": 14,
-     "ok": 14,
+     "run": 16,
+     "ok": 16,
      "by_host": {
       "client-a.test": {
-       "run": 7,
-       "ok": 7
+       "run": 8,
+       "ok": 8
       },
       "client-b.test": {
-       "run": 7,
-       "ok": 7
+       "run": 8,
+       "ok": 8
       }
      }
     }
    },
    "legit_total": {
-    "run": 358,
-    "ok": 358
+    "run": 370,
+    "ok": 370
    },
    "legit_failed_steps": {},
    "fake_crawler": {
-    "requests": 357,
+    "requests": 408,
     "refused_after_requests": null,
-    "refused_after_seconds": null
+    "refused_after_seconds": null,
+    "marked_after_requests": 73,
+    "marked_reason": "not-found"
    },
    "forged_xff": {
     "sent": 92,
     "logged": 92,
     "kept_real_address": 92,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 43,
+    "next_received_real_address": 43
    },
-   "ban": null,
+   "ban": {
+    "addresses": 400,
+    "banned": 192,
+    "refusing": false,
+    "by_reason": {
+     "signature": 192
+    },
+    "median_seconds": 40.0,
+    "p90_seconds": 80.0,
+    "note": "the address memory only observes here: \"banned\" means \"would have been refused\""
+   },
    "legit_requests": {
-    "sent": 1845,
+    "sent": 1952,
     "refused_or_limited": 0
    }
   },
@@ -2242,12 +2296,12 @@
      }
     }
    },
-   "sequence": "rcrrrrcrcrrccrcrccccrccrrrmcrccrrcrcmmcrrrcccrmmrcrrmcmcmmcmccmrmcmmrmrcmcmmmmrmrcmmmmmmrmcmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+   "sequence": "rcrrrrcrcrrccrcrccccrccrrrccrccrrcrccmcrrrcccrmmrcrrmcccmmccccmrmcmmrmrcmcmcmmrcrcmcmmmmrmccmmmmmmcmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmcmmmmmmmmmmcmmmmmmmmmmmmcmmmmmmmcmmmmmmmmmmcmmmmmcmmmmmmmmmmmmcmmmmmmmmcmmmmcmmmmmcmmmcmmmmcmmmmmmmmmmmcmmmmmmmmmccmmmmmmcmmmmmcmmmcmmcmcmmmmmcmmmmmmmmmmmmmmcmmmmmmmcmmmcmmmmmmmcmmmcmmmmmmcmmmmmmmcmmmcmmcmmmccccmcmmmmmmmmmmcmmmmcmmmmmmmmmmcmmmcmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmcmmmcmmmmmmmmcmcmmmmmmmmmmmmmccmmmmmcmmccmmmmmmmmmmmmmmmcmmmmmmmcmmmmmmmcmcmmcmmmmmmccmmmmmmmmmmmmmmmcccmccmmmmmmmmmmmmmmcmcmcmmcmmmmmmcmcmcmmmmmcmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmcmmmmccmmcmcmmmmmcmmmmmmmmccmmmcmmccmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmccmcmmcmcmmmmmcmmmmccmmmmmmmcmmmmmmmmmmmmmmcmmmmmmmmmmmmcmmmmmcmmmmcmmmcmmmmmmmmmcmmmcmcmcmmmmcmmcmmmmmmmmmcmmmmmmmmmmmmcmmmmmmmmmmmmmmcmmmmmmmcmmmcmmmmmmmmmmmmcmmmmmmmmmmmcmmmmcmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmcmcmmmmmcmmmmmcmmmmmmcmmmmmmmmmmmmmmmmmmmcmmmmmmcmmmmmmmcmmmcmmmmmmmmmmmmmmmmmmmccmmmmcmmmmmmmmmmmcmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmcmmmmcmcmmmmmmcmmmmmmmmmmmmmmmmmmcmmmmmmmmmmccmmcmmmmcmmmmmmmmmcmcmmmmcmmmcmmmcmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmcmmmmmmmmmmcmmmmmmmcmmmmmmmmmmccmmmmmmmmmcmmccmmcmmmmcmcmmmmmmmccmmmmmmmmmmmmmmmcmmmmmcmmmmmmmmmmmmmmmmcmmmmmmcmmcmmmmccmmmmmmmmmmmmmmmmmmmmmmcmmmcmcmccmmmmmcmmccmcmmmmmmmcmmmmmmcmmmcmmmmmmcmmmmmmmmmcmmmmmmmmmmmmcmmmmcmcccmmmmmmmcmccmmmmmmmmmmmmmccmmmcmmmcmmmcmccmmmmmmmcmccmmmmmmmmcmmmcmmmmcmmcmmmmmmmmmcmmmmmmmcmmmcmmmcmmmmmmmmcmmmmmcmmmmmmmmmmmmmmmmccmmcmmcmmmmmmmmmmmccmcmmcmmmmmmmcmmmccmmmmmmmmcmcmmmmmmcmmmmmcmmmmmmcmmcmmmcmmcmmmmmcmmmmmmcmmmmcmmcmmmmmcmmmcmmcmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmcmmmcmmmmcmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmcmmmmcmmmmmmmmcmmmmmmcmmmmmcmmmccmmcmmmmcmmmccmmmmmmmmcmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmcmmmmmmmmmmmcmmmmmccm",
    "per_second": {
     "storm_sent": [
      20,
-     20,
-     20,
+     19,
+     21,
      19,
      21,
      20,
@@ -2260,33 +2314,6 @@
      20,
      19,
      21,
-     20,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     20,
      20,
      20,
      20,
@@ -2301,6 +2328,33 @@
      20,
      20,
      20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
      20,
      20,
      20,
@@ -2322,8 +2376,8 @@
      21,
      20,
      20,
-     20,
-     20,
+     19,
+     21,
      20,
      19,
      21,
@@ -2338,8 +2392,8 @@
     ],
     "storm_reached_next": [
      10,
-     9,
-     6,
+     8,
+     7,
      4,
      2,
      0,
@@ -2473,12 +2527,12 @@
      }
     },
     "well-known": {
-     "run": 47,
-     "ok": 47,
+     "run": 48,
+     "ok": 48,
      "by_host": {
       "client-a.test": {
-       "run": 23,
-       "ok": 23
+       "run": 24,
+       "ok": 24
       },
       "client-b.test": {
        "run": 24,
@@ -2501,16 +2555,16 @@
      }
     },
     "shared-address": {
-     "run": 111,
-     "ok": 111,
+     "run": 114,
+     "ok": 114,
      "by_host": {
       "client-a.test": {
        "run": 56,
        "ok": 56
       },
       "client-b.test": {
-       "run": 55,
-       "ok": 55
+       "run": 58,
+       "ok": 58
       }
      }
     },
@@ -2530,29 +2584,37 @@
     }
    },
    "legit_total": {
-    "run": 366,
-    "ok": 366
+    "run": 370,
+    "ok": 370
    },
    "legit_failed_steps": {},
    "fake_crawler": {
-    "requests": 391,
-    "refused_after_requests": 48,
-    "refused_after_seconds": 13.2
+    "requests": 408,
+    "refused_after_requests": 74,
+    "refused_after_seconds": 18.8,
+    "marked_after_requests": 73,
+    "marked_reason": "not-found"
    },
    "forged_xff": {
     "sent": 93,
     "logged": 93,
     "kept_real_address": 93,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 0,
+    "next_received_real_address": 0
    },
    "ban": {
     "addresses": 10,
     "banned": 10,
-    "median_seconds": 3.0,
+    "refusing": true,
+    "by_reason": {
+     "signature": 10
+    },
+    "median_seconds": 3.5,
     "p90_seconds": 5.0
    },
    "legit_requests": {
-    "sent": 1932,
+    "sent": 1952,
     "refused_or_limited": 0
    }
   },
@@ -2614,7 +2676,7 @@
      }
     }
    },
-   "sequence": "ccrrrcrccrccccrccrrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrcrrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccmrcmrrmcrcrrccrcrrrcrrrcrcccrcmcrrrrrmccccrcrrmcrmcmccrrmrcrcrrrrrmcccrrrcrrrrrcrcmrrcmrrcrcrcccrcccmrrmcrmccmrrmmrrccrcccrccmmcccmmcrcrrmmccmrccrmcrmrmrmrcmcrcmrrcccmmcmrrrcrccrrmrcmrcrmccmcccrmmcrmmmrrmccmmmmrcmmrrcmccmccccmmmrrmmmcmcrmmrmmccrrmcrmcmcmrcmmcrmrrcrmmmmmrrrrcccrrmrmmcmrmcrmrcccmmccmmmccmcmmmmmrmmmcccmcmmcmmrmmmccmmmmmmcmmcmmrmcrmcrmmmrmccmmmrmccrrmmmmmrrrcmcrrrmcmmcmrmmcmcmccmmrrmmmmmmrmmmmmcmmmrmcmmmmmmmrmmmrmmmmmmmrmmrmmrmmcmmcmmmrmcmmmmrmmccrmmmmmrrrrmrccrmcmmmmcmmmmmmrmmmrcmmmmmmcmmmmmcmmmrmmmmmmmmmcmmmcmmmmmmmcmmrmmcmmmmmrmmmcmrmmmmrmmcmrmmmmmrrrrmccmcmrmmmmmmmmmmmcmmmrmmmmmmmrmmmmmcmmmrmmmmmmmmmmmmmmmmmmmmmmmmrmmcmmmmmrmmmmmcmmmmrmmmmcmmmmmcrrrmrmmcmcmmmmmmmmmmmmmmmcmmmmmmmrmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmcmmmmmmmmmmrmmmmrmmmmmrrcrmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmcmmmmcmmmmmrrrrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmrccrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmcrcrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmcccrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrrmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmm",
+   "sequence": "ccrrrcrccrccccrccrrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccmrcmrrmcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrmcrmcmccrrmrcrcrrrrrmcccrrrcrrrrrcrcmrrcmrrcrcrcccrcccmrrmcrmccmrrcmrrccrcccrcccccccmmcrcrrmmccmrccrmcrmrmrmrcmcrcmrrcccmmcmrrrcrccrrmrcmrcrmccmcccrmccrmmmrrmcccmmmrcmmrrcmcccccccmmcrrccmcmcrmmrmmccrrmcrmcmcmrcmmcrmrrcrcmmcmrrrrcccrrmrmmcmrmcrmrccccmccmmmccmcmmmmmrmcmcccmccmcmmrmcmcccmmmmmcmmcmmrmcrmcrmmmrmccmmmrmccrrmmmmmrrrcmcrrrmccmccrcmcmcmccmmrrmmmccmrmcmmccmmmrmcmmmmmmcrmmmrmmmmmmmrmmrmmrmmcmmccmcrmcmcmmrmmccrmmccmrrrrmrccrmcmmmmcmmmmmcrmmmrcmmmmmmcmmmmmcmmmrcmmmcmmmmcmmmccmmmcmcccmrmmcmmcmmrmmmcmrcmmmrmmcmrmmmcmrrrrmccmcmrmmcmmmmmmmccmmcrmmmmmmmrmmmcmcmmmrmmmmmcmmmmcmmmmmmmmmmcmmrmmcmmmmmrmmmmmcmmmmrmmcmcmmmmmcrrrmrcmcmcmmcmmmmmmmmmmmmcmmmmmmcrmmmmmcmmmrmmmcmmmcmmmmmmmmmmmmmmmmcmmccmmmmcmmmmmmmmmmrcmmmrmmmmcrrcrmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmcmmmmmcmrmmcmcmmmmmmcmmmmmmmmmmmmmmmmmmcmmcmmmmmmmccmccmmmccmmmmrrrrmcmcmmmmcmmmcmmmcmmmmmmmmmmmmmmmcmmmmmmmrmmmmmmmmmcmmmmmmmmmmcmmmmmmmcmmmmmmmmmmccmmmrmmmmmcmmccrccrmmmcmcmmmmmmmccmmmmmmmmmmmmmmmcmmmmmcmmmrmmmmmmmmmmmmcmmmmmmcmmcmmmmccmmmmmmmmmmmmmmmrmmmmmmcmmmcrcrccmmmmmcmmccmcmmmmmmmcmmmmmmcmmmcmmmmmmcrmmmmmmmmcmmmmmmmmmmmmcmmmmcmcccmmmmmmmcmccmmcmmmmmmmmmmcccrmcmmmcmmmcmccmmmmmmmcmccmmmmmmmmcmmmcmmmrcmmcmmmmmmmmmcmmmmmmmcmmmcmmmcmmmmmmmmcmmmmmcmmmmmmmmmmrrmcmmccmmcmmcmmmmmmmmmmmccmcmmcmmmmmmmcmmmccmmmmmmmmcmcmmmmmmcmmmmmcmmmmmmcmmcmmmcmmcmmmmmcmmmmmmcmrcmcmmcmmmmmcmmmcmmcmmmmmmmmmmmmmmcmmmmmmmmmcmmmmmcmmmcmmmmcmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmcmmmmcmmmrmmmmcmmmmmmcmmmmmcmmmccmmcmmmmcmmmccmmmmmmmmcmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmcmmmmmmrmmmmcmmmmmccmmmmmmm",
    "per_second": {
     "storm_sent": [
      20,
@@ -2650,16 +2712,6 @@
      19,
      21,
      19,
-     20,
-     20,
-     20,
-     21,
-     19,
-     21,
-     20,
-     19,
-     21,
-     19,
      21,
      20,
      20,
@@ -2669,8 +2721,8 @@
      20,
      19,
      21,
-     20,
-     20,
+     19,
+     21,
      20,
      20,
      20,
@@ -2683,8 +2735,24 @@
      20,
      20,
      20,
-     19,
      20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
      21,
      20,
      20,
@@ -2692,20 +2760,14 @@
      19,
      20,
      21,
-     20,
-     20,
-     20,
-     20,
-     19,
-     21,
      19,
      20,
      21,
      19,
      21,
      19,
-     20,
      21,
+     20,
      20
     ],
     "storm_reached_next": [
@@ -2719,8 +2781,8 @@
      7,
      9,
      13,
-     10,
-     12,
+     11,
+     11,
      9,
      9,
      13,
@@ -2817,16 +2879,16 @@
      }
     },
     "form": {
-     "run": 49,
-     "ok": 49,
+     "run": 47,
+     "ok": 47,
      "by_host": {
       "client-a.test": {
-       "run": 25,
-       "ok": 25
-      },
-      "client-b.test": {
        "run": 24,
        "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
       }
      }
     },
@@ -2873,12 +2935,12 @@
      }
     },
     "shared-address": {
-     "run": 110,
-     "ok": 110,
+     "run": 108,
+     "ok": 108,
      "by_host": {
       "client-a.test": {
-       "run": 55,
-       "ok": 55
+       "run": 53,
+       "ok": 53
       },
       "client-b.test": {
        "run": 55,
@@ -2902,29 +2964,37 @@
     }
    },
    "legit_total": {
-    "run": 365,
-    "ok": 365
+    "run": 361,
+    "ok": 361
    },
    "legit_failed_steps": {},
    "fake_crawler": {
-    "requests": 391,
-    "refused_after_requests": 48,
-    "refused_after_seconds": 14.1
+    "requests": 400,
+    "refused_after_requests": 150,
+    "refused_after_seconds": 38.7,
+    "marked_after_requests": 149,
+    "marked_reason": "not-found"
    },
    "forged_xff": {
     "sent": 92,
     "logged": 92,
     "kept_real_address": 92,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 14,
+    "next_received_real_address": 14
    },
    "ban": {
     "addresses": 100,
     "banned": 99,
+    "refusing": true,
+    "by_reason": {
+     "signature": 99
+    },
     "median_seconds": 25.0,
     "p90_seconds": 50.0
    },
    "legit_requests": {
-    "sent": 1926,
+    "sent": 1910,
     "refused_or_limited": 0
    }
   },
@@ -2936,7 +3006,7 @@
    "duration": 90.0,
    "storm": {
     "sent": 1800,
-    "reached_next": 798
+    "reached_next": 861
    },
    "known_families": {
     "sent": 877,
@@ -2944,7 +3014,7 @@
    },
    "random_families": {
     "sent": 923,
-    "reached_next": 798
+    "reached_next": 861
    },
    "families": {
     "unknown-host": {
@@ -2963,85 +3033,45 @@
     },
     "random-route": {
      "sent": 294,
-     "reached_next": 250,
+     "reached_next": 276,
      "answers": {
-      "closed": 44,
-      "404": 250
+      "closed": 18,
+      "404": 276
      }
     },
     "random-word": {
      "sent": 317,
-     "reached_next": 282,
+     "reached_next": 296,
      "answers": {
-      "closed": 35,
-      "404": 282
+      "closed": 21,
+      "404": 296
      }
     },
     "random-file": {
      "sent": 312,
-     "reached_next": 266,
+     "reached_next": 289,
      "answers": {
-      "closed": 46,
-      "404": 266
+      "closed": 23,
+      "404": 289
      }
     }
    },
-   "sequence": "rrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcmcrrrrrrmcrccrcrrcrcrrmrcccrrcrcccrrcrrmmrmcrmmrrrrcccccrcrcrrrmrcrcmcccccrccccrccrrrcrccccmmrmccrrcccmrrcrcrmrmccmcrcccccrmrrcccrcccmrrrcmcrrcrmcccrmmrrrrcmccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrmrrmrcccrcccrrcmccrccrrrrcccccrcrccrcrrrccrcccccmcrrccrrrrrrrrrcccrmrccrrrcrrrccrrmrrrmccrcrcrccrrrrrcrrccrrrmrrccrmcrmmrrccrrrrrrrmrcrmrrrrrrcccmrrrcrrrmmmccrccrrrmcccrcrrmcmmcmmrmrrrcrmrcrrcccrcrrcmmrrccrrmcrmmrrccmcmrrmcmrmrrcrmmrrrrrrmmrmccmmcrrccrcmmcrccrcrmcccrmcmmrccmmrmrmrrccrcccmmmmrmmmrcrmmmrrrccrmcmcrmcccmmrmrmccmmrrmrcmcrrrmmrrcrmmrmcmmrrrcmmrccccrmcrmrcccrmrccrcccrcccrccrrrcccrmcrrmcrmrrmrrmcrmcmccrmcmcmmrrrccmmmmccccrccrcccmrmrrccmrrrcrrccrrrrccrccrmccrcrccrcrcmcrmccrmmmcmrrcrmccrrrmcrrmrcrmrcrcrmmrmmccmcrrccrrcmrcrmcrcrccrcmmcccmcrrmmmcrrcccrrmrmrrmcrmcmmcmmrmrrrmcmcrccmcmcrrrrmmrcrmrrmcrmmcrmrmcmrrmrmcmcrmrmmcrrrcrmmcmmrmmmrcccrrmmcrmrrcrmccrcmmmmrcrmmcmcmccmccmmmmmmmcmmmrmcmmmrccmmrmmmrcmmrmmmrmcmmrmmccmccmrccrmmrccrmmrmcmmrcrcmmcrrrmrmccmccrmcmrrrrmmmrrmrrcrccrmcmcmc",
+   "sequence": "rrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcmcrrrrrrmcrccrcrrcrcrrmrcccrrcrcccrrcrrmmrmcrmmrrrrcccccrcrcrrrmrcrcmcccccrccccrccrrrcrccccmcrmccrrcccmrrcrcrmrcccmcrcccccrmrrcccrcccmrrrcmcrrcrmcccrcmrrrrcmccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrcrrcrcccrcccrrcrccrccrrrrcccccrcrccrcrrrccrcccccccrrccrrrrrrrrrcccrcrccrrrcrrrccrrrrrrcccrcrcrccrrrrrcrrccrrrrrrccrrcrcrrrccrrrrrrrcrcrrrrrrrrccccrrrcrrrcrcccrccrrrccccrcrrrcccccrrrrrrcrrrcrrcccrcrrcmrrrccrrmcrcrrrcccccrrmccrcrrcrccrrrrrrmmrmccmmcrrccrcrccrccrcrccccrmcccrccrcrcrrrrccrccccccmrmcrrcrrrcrrrccrmcmcrmcccrrrcrmccccrrcrcccrrrmrrrcrccrrcmmrrrccmrccccrrcrrrcccrcrccrcccrcccrccrrrcccrmcrrrcrrrrcrrccrmccccrrcmcrmrrrccrcccccccrccrccccrmrrcccrrrcrrccrrrrccrccrmccrcrccrcrcccrrccrccccmrrcrrccrrrccrrcrcrrrcrcrrmrmrccccrrccrrcrrcrccrcrccrcmmcccccrrrrmcrrcccrrcrmrrccrcccrccrrcrrrrcrcrccccccrrrrmcrcrcrrmcrmccrcrmcmrrmrmcrcrmrrrcrrrcrmmcmmrmmcrcccrrrccrcrrcrmccrcmmrcrcrrrcmccccrccrmmmcmmcccrrrcrrmrccrcrmrmrcmmrmccrmcmrrmmccrccmrccrmrrccrmcrcccmrcrcmmcrrrmrrccrccrcccrrrrcmcrrrrrcrccrmcmcmc",
    "per_second": {
     "storm_sent": [
      20,
      20,
-     20,
-     20,
-     20,
      19,
-     20,
-     20,
      21,
      20,
      19,
      21,
      19,
      21,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     20,
-     19,
-     20,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     19,
-     21,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
      20,
      19,
      21,
      19,
-     20,
      21,
      19,
      21,
@@ -3056,6 +3086,43 @@
      20,
      19,
      21,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
      19,
      20,
      21,
@@ -3063,6 +3130,9 @@
      19,
      21,
      20,
+     19,
+     21,
+     20,
      20,
      20,
      20,
@@ -3076,22 +3146,22 @@
      21,
      19,
      21,
-     19,
-     21,
-     20
+     20,
+     20,
+     19
     ],
     "storm_reached_next": [
+     10,
+     8,
+     6,
+     12,
+     12,
+     8,
+     8,
+     9,
+     12,
+     15,
      11,
-     7,
-     8,
-     13,
-     9,
-     8,
-     8,
-     9,
-     12,
-     14,
-     12,
      10,
      12,
      14,
@@ -3132,44 +3202,44 @@
      12,
      12,
      9,
-     7,
+     8,
      7,
      14,
-     11,
+     12,
+     14,
      13,
-     12,
-     12,
-     7,
+     14,
      9,
+     12,
+     11,
+     8,
      9,
-     8,
-     8,
-     5,
      6,
      7,
-     5,
      10,
+     7,
+     12,
+     8,
+     7,
+     11,
      6,
+     10,
+     8,
+     8,
+     12,
+     10,
+     7,
+     8,
+     9,
+     10,
+     10,
      7,
      9,
-     3,
-     10,
-     8,
-     7,
-     10,
-     7,
-     5,
-     8,
-     5,
-     10,
-     7,
-     7,
-     7,
-     0,
      4,
-     4,
+     10,
      6,
      7,
+     10,
      8
     ]
    },
@@ -3245,16 +3315,16 @@
      }
     },
     "shared-address": {
-     "run": 112,
-     "ok": 112,
+     "run": 111,
+     "ok": 111,
      "by_host": {
       "client-a.test": {
        "run": 56,
        "ok": 56
       },
       "client-b.test": {
-       "run": 56,
-       "ok": 56
+       "run": 55,
+       "ok": 55
       }
      }
     },
@@ -3274,29 +3344,37 @@
     }
    },
    "legit_total": {
-    "run": 367,
-    "ok": 367
+    "run": 366,
+    "ok": 366
    },
    "legit_failed_steps": {},
    "fake_crawler": {
-    "requests": 391,
-    "refused_after_requests": 48,
-    "refused_after_seconds": 14.4
+    "requests": 408,
+    "refused_after_requests": 74,
+    "refused_after_seconds": 21.0,
+    "marked_after_requests": 73,
+    "marked_reason": "not-found"
    },
    "forged_xff": {
     "sent": 92,
     "logged": 92,
     "kept_real_address": 92,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 39,
+    "next_received_real_address": 39
    },
    "ban": {
     "addresses": 400,
-    "banned": 141,
+    "banned": 58,
+    "refusing": true,
+    "by_reason": {
+     "signature": 58
+    },
     "median_seconds": 60.0,
     "p90_seconds": 80.0
    },
    "legit_requests": {
-    "sent": 1938,
+    "sent": 1932,
     "refused_or_limited": 0
    }
   },
@@ -3358,15 +3436,15 @@
      }
     }
    },
-   "sequence": "rrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcmcrrrrrrmcrccrcrrcrcrrmrcccrrcrcccrrcrrmmrmcrmmrrrrcccccrcrcrrrmrcrcmcccccrccccrccrrrcrccccmmrmccrrcccmrrcrcrmrmccmcrcccccrmrrcccrcccmrrrcmcrrcrmcccrmmrrrrcmccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrmrrmrcccrcccrrcmccrccrrrrcccccrcrccrcrrrccrcccccmcrrccrrrrrrrrrcccrmrccrrrcrrrccrrmrrrmccrcrcrccrrrrrcrrccrrrmrrccrmcrmmrrccrrrrrrrmrcrmrrrrrrcccmrrrcrrrmmmccrccrrrmcccrcrrmcmmcmmrmrrrcrmrcrrcccrcrrcmmrrccrrmcrmmrrccmcmrrmcmrmrrcrmmrrrrrrmmrmccmmcrrccrcmmcrccrcrmcccrmcmmrccmmrmrmrrccrcccmmmmrmmmrcrmmmrrrccrmcmcrmcccmmrmrmccmmrrmrcmcrrrmmrrcrmmrmcmmrrrcmmrccccrmcrmrcccrmrccrcccrcccrccrrrcccrmcrrmcrmrrmrrmcrmcmccrmcmcmmrrrccmmmmccccrccrcccmrmrrccmrrrcrrccrrrrccrccrmccrcrccrcrcmcrmccrmmmcmrrcrmccrrrmcrrmrcrmrcrcrmmrmmccmcrrccrrcmrcrmcrcrccrcmmcccmcrrmmmcrrcccrrmrmrrmcrmcmmcmmrmrrrmcmcrccmcmcrrrrmmrcrmrrmcrmmcrmrmcmrrmrmcmcrmrmmcrrrcrmmcmmrmmmrcccrrmmcrmrrcrmccrcmmmmrcrmmcmcmccmccmmmmmmmcmmmrmcmmmrccmmrmmmrcmmrmmmrmcmmrmmccmccmrccrmmrccrmmrmcmmrcrcmmcrrrmrmccmccrmcmrrrrmmmrrmrrcrccrmcmcmcrcmrcmccmrcmmcmmmcmcmrmcmmrrrcmmmmmrmrmccmcrrmmrmrcmcmrccmrrmmcccrcrcrccmcmcccmccmrrmrcmccrmmmcmrcrcmmcrrcmcrrmrrcmcrrcrmmcmmrcmccrrrcccmrcrmrcrccmrcmmmcmmmcrmmmccrmrrcrmrmcrmccmmmmmmmrmcccmrmrrcmmcmmrcrcmmcmcmcrmcrmmccmcmrmrcmcmcmcrmrmmmrrcccmmmmmcmmmrccmrcmmmcmrrccmrmrmmmmmcmcmmcmrmrcmmrmmmmmmmmmmmcmmmmmrcmmmrmmmcmmmcmmmcmcmmcmmmmmrcmrmmrmmcrmrmmcmmmmrccmmmmccrmcmcrmcmcmrmrrrrmmmccmccccmmrmmmmmrrrmcrmcrmrmmmmmmmmmmmrmmmmrcccmmmmmrmrmmmmccrmmrmrcmmmrcmmrcmmmrrcrrccmmrmmmcmmccmccmccmmccmmmcmrrrrmmmccrmrrrmcrmmcccmrmmmmmccmmmccrrmmmccrmrrrmrmrcmmmmmmmmcmmmmmcmccccmcmrrmmrmmmmmmmcmcmcmrmccrmmrmmcccmmmmmcmcrmmrmmmcmcmcmcrmmmcmmrmcmmmrrmmmmmmmmrmmmrmmmcrmmmmmrcmcmcmcmmmmmmmrmmrmcmrmmmrmmmmmmmmmmmrmmmmmcmmmmrmmmcmmmmmmmrmrmmmmmmmmcmmcmmcmmmrmrmmrmmmmcrrmmmmmcrmcmmrmmmrmcmcccrmmmcmmmcccmmrmmmmmcrcmrcmrcmrmmmmmmmmmmmcmmmmcmcmmmmmmcmrmmmmmmrmmrmccmmmcmmmcrmmmrcrrrmrmrmmmmrmmmmmmmmrmmmmrmmmrmrrcrmmmrccmrcrmrcmmmcmmrmmmmmcmmmmcmrrmmmcrrmrcrmrmcmmmmmmmmmrmmmmmcmrmrmmcmcrmmcmmmmmmmrmrmmmrmrmrmmrmmmcrmmmmmmmmcmmcmmmmmcmmmmrmmmmmmrmmmmmcrmmmmmmmmrmmmrmmmmrmmmmmrcmcmcmcmmmmmmmrmmcmmmcmmmcmmmmmmmmmmmcmmmmmcmmmmcmmmcmmmmmmmcmrmmmmmmmmmmmcmmcmmmcmrmmrmmmmmccmmmmmrrmmmmcmmmrmmmmrmcmmmmmmmmccmmrmmmmmmccmcmmcmmrmmmmmmmmmmmcmmmmrmmmmmmmmmmcmmmmmmrmmcmmrmmmmmmmrrmmmrrrcrmrmcmmmmcmmmmmmmmrmmmmcmmmcmccmrmmmcrmmrcrmrrmmmrmmcmmmmmmmmmmmmccmmmrccmcmcmcmcmmmmmmmmmrmmmmmmmcmcmmmmccmmrmmmmmmmrmrmmmrmcmcmmcmmmrcmmmmmmmmmmmrmmmmmmmmmmrmmmmmmcmmmmmrcmmmmmmmmcmmmrmmmmrmmmmmcrmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmcmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmrmmrmmmmmmcmmmmmrrmmmmmmmmcmmmmrmcmmmmmmmmccmmcmmmmmmrcmmmmmmmcmmmmmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmrmmcmmrmmmmmmmcrmmmcccmcmcmcmmmmmmmmmmmmmcmmmmmmmmcmcmmcmmmmrmmrmrmrcmmmcmmcmmmmmmmmmmmmrmmmmcmcmrmmmmmcmmmmmmmmmrmmmmmmmcmrmmmmrcmmcmmmmmmmcmrmmmcmmmmmmrmmmcmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmcmmmmmcmmmmmmmmmcmmmcmmmmcmmmmmccmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmcmmmmmmmmmmmmccmmmmmmmmrmmmmrmmmmmmmmmmcrmmmmmmmmmccmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmrmmrmmrmmmmmmmmrmmmmccmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmrmcmrrmmmcmmcmmmmmmmmmmmmrmmmmmmmmcmmmmmrmmmmmmmmmrmmmmmmmcmrmmmmcmmmrmmmmmmmmmcmmmcmmmmmmcmmmrmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmcmmmmmmmmmmmmmmmcmmmcmmmmrmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmrmmmmmmmmmmmmrrmmmmmmmmrmmmmrmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmrmmcmmcmmmmmmmmrmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmcmcmcrmmmrmmcmmmmmmmmmmmmrmmmmmmmmmmmmmmrmmmmmmmmmcmmmmmmmmmcmmmmrmmmcmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmcmmmmmmmmmmmmmmmcmmmmmmmmcmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmcrmmmmmmmmcmmmmcmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmrmmmmmmmmmmmmmmcmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmrmmmcmmcmmmmmmmmmmmmrmmmmmmmmmmmmmmrmmmmmmmmmrmmmmmmmmmmmmmmrmmmrmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmccmmmmmmmmrmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmcmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmrmmrmmmmmmmmmmmmrmmmmmmmmmmmmmmrmmmmmmmmmrmmmmmmmmmmmmmmcmmmcmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmcmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmrmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmcmmmmmmmmmmmmrmmmmmmmmmmmmmmrmmmmmmmmmrmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmrmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmcmmmmmmmmmmmmcmmmmmmmmmmmmmmrmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+   "sequence": "rrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcmcrrrrrrmcrccrcrrcrcrrmrcccrrcrcccrrcrrmmrmcrmmrrrrcccccrcrcrrrmrcrcmcccccrccccrccrrrcrccccmcrmccrrcccmrrcrcrmrcccmcrcccccrmrrcccrcccmrrrcmcrrcrmcccrcmrrrrcmccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrcrrmrcccrcccrrcmccrccrrrrcccccrcrccrcrrrccrcccccccrrccrrrrrrrrrcccrmrccrrrcrrrccrrmrrrmccrcrcrccrrrrrcrrccrrrmrrccrmcrmmrrccrrrrrrrcrcrmrrrrrrcccmrrrcrrrcmmccrccrrrmcccrcrrmcmccmmrmrrrcrmrcrrcccrcrrcmmrrccrrmcrmmrrccmcmrrmcmrcrrcrccrrrrrrmmrmccmmcrrccrcmccrccrcrccccrmccmrccmcrmrmrrccrcccmmcmrmcmrcrmmcrrrccrmcmcrmcccmmrmrmccmmrrcrcccrrrmmrrcrccrmcmmrrrcmmrccccrmcrmrcccrcrccrcccrcccrccrrrcccrmcrrmcrmrrcrrccrmcmccrmcmcmmrrrccmmcmccccrccrccccrmrrccmrrrcrrccrrrrccrccrmccrcrccrcrcmcrmccrcmmcmrrcrmccrrrccrrmrcrmrcrcrmmrmmccmcrrccrrcmrcrmcrcrccrcmmcccccrrmmmcrrcccrrcrmrrmcrmccmccmrmrrrmcmcrccmcmcrrrrmmrcrmrrmcrmmcrmrmcmrrmrmcmcrmrmmcrrrcrmmcmmrmmmrcccrrmccrmrrcrmccrcmmmcrcrmmcmcmccmccmmmmcmmcccmrmcmmmrccmmrmmmrcmmrmcmrmcmmrmmccmccmrccrmmrccrmmrmccmrcrcmmcrrrmrmccmccrccmrrrrmmmrrmrrcrccrmcmcmcrcmrccccmrcmmcmcmcmcmrmcmmrrrcmcmmmrcrmccmcrrmmrcrcmcmrcccrrcmcccrcrcrccmcmcccmccmrrmrcmccrmmmcmrcrcmccrrcmcrrmrrcmcrrcrcmcmmrcmccrrrccccrcrmrcrccmrcmmmcmcccrmcmccrmrrcrmrccrmccmmmmmmmrccccmrmrrcmmcmmrcrcmmcmcccrmcrmmccmcmrmrcccmcmcrmrmmmrrcccmccmmcmmmrccmrcmmmcmrrccmrcrmmmmmcmcmmcmrcrcmcrmmmmmmmccmmcmmmmmrcmmmrmmmcmmmcmmmcmcmmcmmmccrcmrccrmmcrmrcmcmmmmrccmmmmccrmcmcrmcmcmrmrrrrmmmccmccccmcrmmmmmrrrmcrccrmrmmmcmmmmmmmrmcmcrccccmmmmrmrmmcmccrmmrmrcmmmrcmmrcmmmrrcrrccmrmcmmccmccmccmccmmccmcmcmrrrrmmmccrmrrrmcrmmcccmrmmmmmccmmmccrrmmcccrmrrrmrmrccmmmmmmmcmmmmmccccccmcmrrmcrmmcmmmmcmcmcmrmccrcmrmmcccmmmmmcmcrmmrmmccccmcmcrmmmccmrmcccmrrcmmmmmmcrmccrmmmcrmmccmrcmcmcmcmmmmmmmrmmrmcmrmmmrmmcmmmmmcmmrmmmcmcmmmmrmmmcmmmmmmmrmrcmmcmmmmcmmcmmcmmmrmrcmrcmcmcrrmmmmmcrmcmcrmmmrmcmcccrmmccmmmcccmmrmmmmmcrcmrcmrcmrmmmmmmmcmmmccmcccmcmmmmcccmrmmmmmmrmmrmccmmccmmmcrmcmrcrrrmrmrmccmrmcmmmmcmrmmmmrmmmrmrrcrmmmrccmrcrcrcmmmcmmrmmmmmccmmmccrrmmmcrrmrcrmrmcmmmmcmmmmrmcmmmcmrmrcmcmcrmmcmmmcmmmrmrcmmrmrmrmmrmmmcrmmmmmmmmccccmcmmmcmmmmrmmmmcmrmmcmmcrmmmmmmmmrcmmrmmmmrmmmmmrcccmcmcmmmmmcmrmmcmmmcmmmcmmcmmmmmcmmcmcmmmcmmmmccmmcmmmmmcmccrmmmmcmmmmmmcmmcmmmcmrcmrmmmmcccmmmmmrrcmmmccmmrmccmrmcmmmmmmmmccmmrmcmmmmccmcmcccmrmmmccmcmccmcmmmmrmmmmmmmcmmcmmmmmmrmmcmmrcmmmmmmrrmmmrrrcrmrmcmmmmcmmcmmmmmrmmmmccmmcmccmrmmmcrcmrcrmrrmmmrmmcmmmmcmmmcmmcccmmmrccccmcccmccccmmmmmmrmcmmmmmcmcmmmmccccrmmmmmmmrmrmmmrmcmcmmcmmmrcmmmmmmmmmmmrmmmcmmmmmmrmmmmmmccmmmmrcmmmmmmmmcmcmrmmmmrmmmcmcrmmmmmmmmmmcmmrccmmmmmmmcmmmmmmmmmmcmmmmmmmrmmmmcmmmmmmccmmmmmcmmmmmmmmmmmmmmmmmmmmrmcrcmcmcmccmmcmrrmcmmmmmcccmmcrccmmmmmmmmccmmcmmmmmmrcmmccmmcccmmmmmmmmmcmmmmmcmmmmmcmmmmrmmcmmmrmccmmrcmmmmmmcrmmmcccmcmcmcccmcmcccmmmmmcmmmmmmcmcmcmmcmmmcrmcrmrmrcmmmcmmcmmmmmcmmmmmmrmmmccmcmrmcmmmcmmmcmmmcmrmmmmmmmcmrmmmmrccmccmmmmmmcmrmmmcmmmmmmrmmmcmmmmmmmmmmmmcmmmcmmmcmmrmmmmcmccmcmccmmcmmmmmccmmmcmmmmcmmmmcccmmmmmmmmmmmmccmcmmmmmmmmmmmcmmmmccmmmmmcmmrmmmcrmmmmmmmmcmmmmmmmccmmmmcmmmmmmmmmmmrmmcmmmmmmmmmmmmcccmmmmmmmrmmmmrmmmcmmmmmccrmmmmmmmmmccmmcmmmcmmmmmmmmmmmmmmcmmcmmmmmmmmmmrmmcmmmrmmrmmrmmmcmmmmrcmmcccmcmmmmmmmmcmmmmcmmmcmmmmmccmmmmmmmmmmmrcmrmcmrrmmmccmcmmmmmmmmmmcmrcmmmmmmmcmmmmmrmmmcmmmmcrcmmmmmccmrcmcccmmmrmmmccmmmmcmmmcmmmmmmcmmmrmmmmccmmmmmmcccmmmmmmmmrmmcmmmcmmmmmmmmmcmcmmmcmmcccmmmrmmmmmrmmmcmmmmcmmmmcmcmmcmmmmmmmmmmmmmcmmmmmmmmmmrcmmmrmmmmmmmcmmcmmcmmmmmmmmcmmmmmmmmmmmccmrmcmmcmmmmmmmrrmmmmmmmmrmmmmrmcmcmmmmcmmrmcmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmcmrmmmmmmrmmcmccmmmmmmmmrmmcmmmmcmmmmmmmmmmmmmmmmcmcmmmccmmmmmcmmmmcmcmmcmcmcrmmmrmmcmmccmmmmmmmmrmmmmmmmmmmmmmcrmmmcmmmmmccmmmmcmmmcmmmmrcmmcmmmmmmcmmmmmmmmcmmmmmmmmrmmmmmmmmmmmmcmmcmmmmmmmrmmmmmmccmmmmmcmmmcmmmmcmmmmmccmccmmmcrmmmmmmmmmcmmmmmmmmmmmmmmmmccmmmmcmmmmmmmmmcccmcmrmmmmmmmmmcmmmmmmmmmmmmcccmcmmmmmmmmmmrmmmmmmmcmcmccrmmmmmmmmcmcmmccmmmmmmmmmmrmmmmmmmmmcmmmmmmmmmcmmcccmmmmmmmmmmcmmmmcmmmcmrmmmmmmrmmcmmccmcmcmmmcmmmmmmmrmmmmmmmmmmmmmcmcmmmcmmmmcmmmmcmcmmmmccmmcmmmrmmmcmmcmmccmmmmmmmmrmcmmmmmcmcmmmmrmmmmmmcmmrmmcmmmmmmcmmcmrmcmrmmmmmmmcmmmmmmmmmcmmmmmcrmmmmmmmmmmmmmmmmmmmmcmmcmmmcmmcmcmmmmmmmmmmmcmcmmmmmmmmcmmmmmrmmmcmcmmmcmmcmmmmcmmmmmmmmccmccmmmmcmccmmmmrmmmmcmcccmmcmmmmmmmccmcmmmmmcmmmmmmmmmmmmmrmmmcmmmmmmcmccmccmccmmrmmmmmmcmmmmmmmmmcmmmmmmmmmmmmmmmmmmcmmmcmcmmcmmmmmmmmmccmmmmmmmrmmmmcmcmmmmcmmmcmmmmcmmmmmmmmrcmmmmmmcmmmmcmccmmmmcmmmmcmcmmmmmmmmmmmmmmmmcmmcrmcrmmmmcmmmmmmmrcmmmmmmmmcmmcmrcmmmmmmmmrmmmmmcmmmmcmmmcmmmcmmmmmcmmmmmmmmcmmmmmmmmmcmmmmmmmmmmmmmmcmmmmmmmmmmmmmmcmmmmmmmmmmmmmmcmmmmmmmmmmmmmmcccccmmmmmmmmmcmmmmmmmmmmmmmmmmmmcmmmmmcmmcmmmrmmmmmcmmmcmmmmmcmmmcmmmmcmmmmmmmmmmmmmmmmcccmmmmmmmmmmmmcmcmmcmmmcmmmmmmmmmcmmmmmcmmmmmmmmcmmmmmmmmmmmmcmmcmmmmmmmmmmmmmmmmmmmmmcrmcmmmmrmmmmmccmmmmmmmmcmmmmmmrmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmcmcmmmmmmcrmmcmcmmmmmmmcmmrmmmccmmmmmmmmmrmmmcmmmcmrmcmmmmmmmmcmmmcmmmmmmcmcmmmmmmmmmmcmmmcmmmmmcmmmmmmcmmmmcmmmcmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmcmmcmmmmmccmcmmmmcmmmcmmmmcrmcmmcmmmmmmmmcmmmmmmmmmcmcmmcmmmmmmmmmmmmmmmcmmmmmmmmmmmcmmmmmmmmrmmmcmmmmmcmmmmcmmmmmmmmcmmcmmmcmmmmmmmmcmmmmmmmmmmcmcmmmmcmmmmmrmcmmmmrmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmcmmmmmmmmcmmmmmmcmmmmmmmmcmmmmmcmcccmmcmmcmmmmmmmcmmmmccmmmmcmmmcmmmmrmmmmmmmmmccmmmmmcmmmmmmmcmmmmmmmmmmmmcmmmmcmmmmcmmcm",
    "per_second": {
     "storm_sent": [
      19,
      20,
      20,
      20,
-     19,
      20,
+     19,
      21,
      19,
      21,
@@ -3375,8 +3453,8 @@
      20,
      20,
      19,
-     20,
      21,
+     20,
      20,
      20,
      19,
@@ -3402,21 +3480,21 @@
      21,
      19,
      21,
-     20,
-     20,
+     19,
+     21,
      20,
      20,
      19,
-     20,
      20,
      20,
      21,
+     20,
      19,
      21,
      19,
-     20,
      21,
      20,
+     20,
      19,
      20,
      21,
@@ -3424,9 +3502,9 @@
      20,
      20,
      20,
-     19,
-     21,
+     20,
      20,
+     20,
      19,
      21,
      20,
@@ -3448,29 +3526,29 @@
      20,
      19,
      21,
+     20,
+     20,
      19,
      21,
-     19,
      20,
+     19,
      21,
-     20,
-     20,
      19,
      21,
      20,
      20,
      20,
      20,
-     19,
      20,
+     19,
      21,
      20,
      20,
      19,
      21,
      19,
-     20,
      21,
+     20,
      19,
      20,
      20,
@@ -3482,8 +3560,8 @@
      20,
      20,
      19,
-     21,
      20,
+     21,
      20,
      19,
      20,
@@ -3493,15 +3571,15 @@
      21,
      19,
      21,
-     19,
      20,
+     19,
      20,
      20,
      20,
      20,
      21,
-     19,
      20,
+     19,
      21,
      20,
      19,
@@ -3525,8 +3603,8 @@
      21,
      20,
      19,
-     20,
-     20,
+     21,
+     19,
      20,
      21,
      19,
@@ -3539,13 +3617,13 @@
      20,
      20,
      20,
-     19,
-     21,
-     19,
      20,
      20,
+     19,
      20,
      21,
+     19,
+     21,
      20,
      19,
      20,
@@ -3566,11 +3644,8 @@
      21,
      20,
      19,
-     20,
-     20,
      21,
      19,
-     20,
      21,
      19,
      20,
@@ -3578,11 +3653,14 @@
      19,
      21,
      20,
-     20,
-     20,
      19,
+     21,
+     20,
      20,
      20,
+     19,
+     21,
+     19,
      21,
      20,
      19,
@@ -3597,10 +3675,10 @@
      21,
      20,
      20,
-     19,
-     21,
      19,
      21,
+     20,
+     20,
      19,
      21,
      19,
@@ -3617,21 +3695,21 @@
      20,
      20,
      19,
-     20,
-     20,
      20,
      21,
+     19,
      20,
+     21,
      19,
      21,
      20,
-     20,
-     20,
      19,
-     20,
-     20,
+     21,
+     19,
      20,
      20,
+     21,
+     19,
      21,
      20,
      20,
@@ -3649,43 +3727,43 @@
      21,
      19,
      20,
-     18,
-     22,
      21,
      19,
-     20,
      21,
      19,
+     20,
      21,
+     20,
+     20,
      20,
      20,
      19,
      21
     ],
     "storm_reached_next": [
-     9,
-     9,
+     11,
+     7,
      8,
      13,
      9,
-     8,
-     8,
+     7,
+     9,
      9,
      12,
+     14,
      12,
-     14,
-     8,
-     14,
+     9,
      13,
+     13,
+     9,
+     9,
+     6,
+     12,
+     9,
      8,
+     6,
      10,
-     6,
-     12,
-     9,
-     8,
-     6,
-     12,
-     9,
+     11,
      12,
      9,
      8,
@@ -3700,12 +3778,12 @@
      12,
      12,
      8,
-     7,
-     13,
+     8,
+     12,
      9,
      11,
-     10,
      9,
+     10,
      8,
      6,
      7,
@@ -3717,8 +3795,8 @@
      8,
      7,
      13,
-     11,
-     13,
+     12,
+     12,
      12,
      13,
      7,
@@ -3735,8 +3813,8 @@
      7,
      8,
      4,
-     8,
-     10,
+     9,
+     9,
      6,
      10,
      7,
@@ -3751,8 +3829,8 @@
      4,
      4,
      6,
-     6,
-     9,
+     7,
+     8,
      3,
      6,
      5,
@@ -3771,8 +3849,8 @@
      2,
      2,
      4,
-     4,
-     4,
+     5,
+     3,
      6,
      4,
      4,
@@ -3981,16 +4059,16 @@
      }
     },
     "form": {
-     "run": 157,
-     "ok": 157,
+     "run": 158,
+     "ok": 158,
      "by_host": {
       "client-a.test": {
        "run": 79,
        "ok": 79
       },
       "client-b.test": {
-       "run": 78,
-       "ok": 78
+       "run": 79,
+       "ok": 79
       }
      }
     },
@@ -4009,12 +4087,12 @@
      }
     },
     "well-known": {
-     "run": 159,
-     "ok": 159,
+     "run": 158,
+     "ok": 158,
      "by_host": {
       "client-a.test": {
-       "run": 80,
-       "ok": 80
+       "run": 79,
+       "ok": 79
       },
       "client-b.test": {
        "run": 79,
@@ -4023,12 +4101,12 @@
      }
     },
     "broken-images": {
-     "run": 156,
-     "ok": 156,
+     "run": 157,
+     "ok": 157,
      "by_host": {
       "client-a.test": {
-       "run": 77,
-       "ok": 77
+       "run": 78,
+       "ok": 78
       },
       "client-b.test": {
        "run": 79,
@@ -4037,16 +4115,16 @@
      }
     },
     "shared-address": {
-     "run": 375,
-     "ok": 375,
+     "run": 378,
+     "ok": 378,
      "by_host": {
       "client-a.test": {
        "run": 188,
        "ok": 188
       },
       "client-b.test": {
-       "run": 187,
-       "ok": 187
+       "run": 190,
+       "ok": 190
       }
      }
     },
@@ -4066,29 +4144,37 @@
     }
    },
    "legit_total": {
-    "run": 1214,
-    "ok": 1214
+    "run": 1218,
+    "ok": 1218
    },
    "legit_failed_steps": {},
    "fake_crawler": {
-    "requests": 1309,
-    "refused_after_requests": 48,
-    "refused_after_seconds": 16.6
+    "requests": 1326,
+    "refused_after_requests": 74,
+    "refused_after_seconds": 21.0,
+    "marked_after_requests": 73,
+    "marked_reason": "not-found"
    },
    "forged_xff": {
     "sent": 310,
     "logged": 310,
     "kept_real_address": 310,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 53,
+    "next_received_real_address": 53
    },
    "ban": {
     "addresses": 400,
-    "banned": 390,
+    "banned": 388,
+    "refusing": true,
+    "by_reason": {
+     "signature": 388
+    },
     "median_seconds": 100.0,
     "p90_seconds": 200.0
    },
    "legit_requests": {
-    "sent": 6406,
+    "sent": 6430,
     "refused_or_limited": 0
    }
   },
@@ -4173,6 +4259,41 @@
      20,
      20,
      20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
      20,
      20,
      19,
@@ -4187,35 +4308,6 @@
      20,
      20,
      20,
-     19,
-     21,
-     20,
-     19,
-     21,
-     19,
-     21,
-     20,
-     19,
-     21,
-     19,
-     21,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     19,
-     21,
-     20,
-     20,
-     20,
-     20,
      20,
      19,
      21,
@@ -4223,13 +4315,7 @@
      20,
      20,
      19,
-     20,
      21,
-     20,
-     20,
-     20,
-     20,
-     20,
      20,
      19,
      20,
@@ -4243,94 +4329,94 @@
     ],
     "storm_reached_next": [
      20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     19,
+     21,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     19,
+     20,
+     20,
      17,
-     23,
-     20,
-     15,
-     25,
-     19,
-     21,
-     19,
-     21,
-     19,
-     20,
-     20,
-     21,
-     19,
-     21,
-     19,
-     20,
-     21,
-     18,
-     22,
-     20,
-     20,
-     19,
-     20,
-     20,
-     20,
-     21,
-     20,
-     20,
-     19,
-     21,
-     19,
-     20,
-     21,
-     20,
-     20,
-     19,
-     21,
-     19,
-     20,
-     21,
-     19,
-     21,
-     20,
-     19,
-     21,
-     19,
-     21,
-     20,
-     19,
-     21,
-     19,
-     21,
-     20,
-     19,
-     21,
-     19,
-     21,
-     19,
-     20,
-     21,
-     20,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     20,
-     20,
-     20,
-     19,
-     20,
-     21,
-     19,
-     21,
-     20,
-     20,
-     19,
-     21,
-     19,
-     20,
-     21,
-     19,
-     21,
-     19,
-     20,
-     20,
+     24,
      20
     ]
    },
@@ -4350,16 +4436,16 @@
      }
     },
     "form": {
-     "run": 49,
-     "ok": 49,
+     "run": 48,
+     "ok": 48,
      "by_host": {
       "client-a.test": {
        "run": 25,
        "ok": 25
       },
       "client-b.test": {
-       "run": 24,
-       "ok": 24
+       "run": 23,
+       "ok": 23
       }
      }
     },
@@ -4392,26 +4478,26 @@
      }
     },
     "broken-images": {
-     "run": 47,
-     "ok": 47,
+     "run": 48,
+     "ok": 48,
      "by_host": {
       "client-a.test": {
        "run": 24,
        "ok": 24
       },
       "client-b.test": {
-       "run": 23,
-       "ok": 23
+       "run": 24,
+       "ok": 24
       }
      }
     },
     "shared-address": {
-     "run": 108,
-     "ok": 108,
+     "run": 109,
+     "ok": 109,
      "by_host": {
       "client-a.test": {
-       "run": 53,
-       "ok": 53
+       "run": 54,
+       "ok": 54
       },
       "client-b.test": {
        "run": 55,
@@ -4435,32 +4521,175 @@
     }
    },
    "legit_total": {
-    "run": 360,
-    "ok": 360
+    "run": 361,
+    "ok": 361
    },
    "legit_failed_steps": {},
    "fake_crawler": {
     "requests": 357,
     "refused_after_requests": null,
-    "refused_after_seconds": null
+    "refused_after_seconds": null,
+    "marked_after_requests": 73,
+    "marked_reason": "not-found"
    },
    "forged_xff": {
     "sent": 92,
     "logged": 92,
     "kept_real_address": 92,
-    "given_crawler_exemption": 0
+    "given_crawler_exemption": 0,
+    "reached_next": 92,
+    "next_received_real_address": 92
    },
    "ban": {
     "addresses": 100,
     "banned": 99,
+    "refusing": false,
+    "by_reason": {
+     "signature": 99
+    },
     "median_seconds": 20.0,
     "p90_seconds": 45.0,
-    "note": "observe mode refuses nothing: \"banned\" here means \"would have been refused\"",
-    "would_refuse_signatures": 691
+    "note": "the address memory only observes here: \"banned\" means \"would have been refused\"",
+    "marked_unknown_host": 277,
+    "marked_probe_path_on_client_domain": 603,
+    "marked_probe_path_any_host": 691
    },
    "legit_requests": {
-    "sent": 1857,
+    "sent": 1867,
     "refused_or_limited": 0
+   }
+  }
+ ],
+ "shared_errors": [
+  {
+   "run": "shared-errors-shield",
+   "scenario": "shared-errors",
+   "variant": "shield",
+   "duration": 60.0,
+   "address": "10.77.61.1",
+   "noise": {
+    "sent": 119,
+    "not_found": 117,
+    "page_not_found": 39,
+    "probes_at_seconds": [
+     26.5,
+     28.0
+    ],
+    "families": {
+     "stale-chunk": {
+      "sent": 39,
+      "answers": {
+       "404": 39
+      }
+     },
+     "broken-image": {
+      "sent": 39,
+      "answers": {
+       "404": 39
+      }
+     },
+     "missing-page": {
+      "sent": 39,
+      "answers": {
+       "404": 39
+      }
+     },
+     "probe": {
+      "sent": 2,
+      "answers": {
+       "closed": 2
+      }
+     }
+    }
+   },
+   "visitors": {
+    "client-a.test": {
+     "run": 25,
+     "ok": 25,
+     "first_failed_after_seconds": null,
+     "requests": 102,
+     "requests_refused": 0
+    },
+    "client-b.test": {
+     "run": 53,
+     "ok": 53,
+     "first_failed_after_seconds": null,
+     "requests": 210,
+     "requests_refused": 0
+    }
+   },
+   "memory_marked": {
+    "client-a.test": {
+     "after_seconds": 28.0,
+     "reason": "signature"
+    }
+   }
+  },
+  {
+   "run": "shared-errors-shield-njs",
+   "scenario": "shared-errors",
+   "variant": "shield-njs",
+   "duration": 60.0,
+   "address": "10.77.61.1",
+   "noise": {
+    "sent": 122,
+    "not_found": 57,
+    "page_not_found": 19,
+    "probes_at_seconds": [
+     26.2,
+     29.3
+    ],
+    "families": {
+     "stale-chunk": {
+      "sent": 40,
+      "answers": {
+       "closed": 21,
+       "404": 19
+      }
+     },
+     "broken-image": {
+      "sent": 40,
+      "answers": {
+       "closed": 21,
+       "404": 19
+      }
+     },
+     "missing-page": {
+      "sent": 40,
+      "answers": {
+       "closed": 21,
+       "404": 19
+      }
+     },
+     "probe": {
+      "sent": 2,
+      "answers": {
+       "closed": 2
+      }
+     }
+    }
+   },
+   "visitors": {
+    "client-a.test": {
+     "run": 25,
+     "ok": 12,
+     "first_failed_after_seconds": 31.4,
+     "requests": 95,
+     "requests_refused": 47
+    },
+    "client-b.test": {
+     "run": 52,
+     "ok": 52,
+     "first_failed_after_seconds": null,
+     "requests": 208,
+     "requests_refused": 0
+    }
+   },
+   "memory_marked": {
+    "client-a.test": {
+     "after_seconds": 29.3,
+     "reason": "signature"
+    }
    }
   }
  ],
@@ -4483,7 +4712,7 @@
   },
   "docker_vm": {
    "cpus": 4,
-   "memory_bytes": 4095127552
+   "memory_bytes": 4095188992
   }
  },
  "verifier_tests": {
