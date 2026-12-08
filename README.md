@@ -133,13 +133,13 @@ the reference setup: the bench shows fewer requests reaching Next.js with journe
 reproduced and repaired. The Next.js stand-in measures neither CPU nor latency.
 
 Shared address with errors (`./run_bench.sh shared <configuration>`, no storm): from one address, a device on
-client A asks for old script chunks, broken images and pages that no longer exist, and 25 seconds in, two probe
+client A asks for old script chunks, broken images and pages that no longer exist, and about 26 seconds in, two probe
 paths; two visitors browse and send the form on client B, one on client A.
 
 Two checks that must not get anything:
 
 - **fake crawler**: the verified crawler's crawl with a Googlebot user agent, from an address outside the
-  crawler ranges. A Googlebot user-agent outside the permitted ranges receives no exemption: it is scored like
+  crawler ranges. A Googlebot user agent outside the permitted ranges receives no exemption: it is scored like
   anyone else, and its stale-link 404s mark it. That is not a sign of malice; a link checker would do the same.
 - **forged `X-Forwarded-For`**: 5% of storm requests claim an address inside the crawler range. Nginx keeps the
   real source address (`set_real_ip_from` trusts one load balancer address only), gives no crawler exemption, and
@@ -191,8 +191,9 @@ name, a reverse name outside Google, a forged reverse name whose forward lookup 
   does not run the client lookup for paths with file extensions. The bench does not measure CPU, only requests.
 - **Counting windows** are fixed slots: a burst split across two slots can reach up to twice the limit before
   a key is remembered. Zones declared with `evict` drop their oldest entries when full.
-- **Browser fetch metadata.** The storm here copies `Sec-Fetch-*` headers like real browsers do, so no rule
-  relies on them to refuse. Observe mode logs `Sec-Fetch-Site` (`sfs`), to see whether your storm carries it.
+- **Browser fetch metadata.** The storm here copies `Sec-Fetch-*` headers like real browsers do. The not-found
+  trigger skips requests whose `Sec-Fetch-Dest` is not `document`: a storm can send that header to avoid it;
+  signatures still apply. Observe mode logs `Sec-Fetch-Site` (`sfs`), to see whether your storm carries it.
 
 ## Observe, then block, and going back
 

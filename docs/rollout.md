@@ -2,7 +2,7 @@
 
 The bench files are written for the bench (two fictional client domains, one Docker network). On a real server the
 same directives go into your existing configuration. Nothing here needs another module than the one in the
-official nginx packages: njs is an official Nginx module (`ngx_http_js_module`, njs 0.9.7 or later).
+official nginx packages: njs is an official Nginx module (`ngx_http_js_module`, tested with njs 1.0.2).
 
 Each rule has its own switch, in one file:
 
@@ -145,7 +145,7 @@ Then:
 sudo nginx -t && sudo nginx -s reload
 ```
 
-The new rules log their decisions without blocking. Your existing rate limits and user-agent rules keep
+The new rules log their decisions without blocking. Your existing rate limits and user agent rules keep
 applying as before. The access log says what would have been refused:
 
 ```sh
