@@ -1,0 +1,54 @@
+{
+ "cases": [
+  {
+   "case": "genuine Googlebot",
+   "address": "66.249.66.1",
+   "accepted": true,
+   "expected": true,
+   "pass": true,
+   "why": "66.249.66.1 -> crawl-66-249-66-1.googlebot.com -> 66.249.66.1"
+  },
+  {
+   "case": "Googlebot user agent, address with no reverse name",
+   "address": "203.0.113.9",
+   "accepted": false,
+   "expected": false,
+   "pass": true,
+   "why": "no reverse DNS name"
+  },
+  {
+   "case": "reverse name outside Google",
+   "address": "203.0.113.10",
+   "accepted": false,
+   "expected": false,
+   "pass": true,
+   "why": "reverse name host-10.example.net is not under googlebot.com or google.com"
+  },
+  {
+   "case": "reverse name forged to look like Google, forward lookup disagrees",
+   "address": "203.0.113.11",
+   "accepted": false,
+   "expected": false,
+   "pass": true,
+   "why": "forward lookup of crawl-66-249-66-1.googlebot.com does not return 203.0.113.11"
+  },
+  {
+   "case": "look-alike domain (googlebot.com.example.net)",
+   "address": "203.0.113.12",
+   "accepted": false,
+   "expected": false,
+   "pass": true,
+   "why": "reverse name crawl.googlebot.com.example.net is not under googlebot.com or google.com"
+  },
+  {
+   "case": "look-alike domain (fakegooglebot.com)",
+   "address": "203.0.113.13",
+   "accepted": false,
+   "expected": false,
+   "pass": true,
+   "why": "reverse name crawl.fakegooglebot.com is not under googlebot.com or google.com"
+  }
+ ],
+ "passed": 6,
+ "total": 6
+}

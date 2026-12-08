@@ -1,0 +1,15 @@
+{
+  "name": "storm-bench-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "White-label Next.js stand-in for the probe storm bench: tenant looked up from the Host header, server-rendered pages and not-found page.",
+  "scripts": {
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

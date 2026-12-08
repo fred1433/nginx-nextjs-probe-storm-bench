@@ -1,0 +1,4 @@
+{"nginx": "1.31.10", "njs": "1.0.2", "node": "v22.21.1", "next": "16.5.1", "react": "19.3.1", "python_replay": "3.13.18",
+ "app_container": {"cpus": 1.0, "memory": "768m", "next_mode": "next build + next start (production)"},
+ "edge_container": {"cpus": 1.0, "memory": "256m", "worker_processes": 2},
+ "docker_vm": {"cpus": 4, "memory_bytes": 4095127552}}

@@ -1,0 +1,17 @@
+Output of ./tools/test_rollout.sh on nginx 1.31.10, 2026-12-08
+  PASS before: probe reaches the app (200)
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS observe: probe still answered (200)
+  PASS observe: unknown host still answered (200)
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS block: probe closed (444, no answer) (000)
+  PASS block: unknown host closed (000)
+  PASS block: ACME challenge on an unknown host still served (200)
+  PASS block: the address that probed is now refused on a real page (000)
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS observe again: the banned address is answered (200)
+  PASS observe again: probe answered (200)
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  PASS restored: no storm files left (0)
+  PASS restored: probe reaches the app as before (200)
+  rollout exit=0

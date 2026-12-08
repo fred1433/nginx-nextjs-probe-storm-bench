@@ -1,0 +1,36 @@
+{
+ "run": "shield-njs-400",
+ "variant": "shield-njs",
+ "spread": 400,
+ "rate": 20.0,
+ "duration": 90.0,
+ "seed": 7,
+ "started": 1796742714.3283718,
+ "ended": 1796742809.9824119,
+ "families": {
+  "unknown-host": 0.15,
+  "known-probe": 0.35,
+  "random-route": 0.17,
+  "random-word": 0.17,
+  "random-file": 0.16
+ },
+ "legit_sources": {
+  "visitors": [
+   "10.77.50.1",
+   "10.77.50.2",
+   "10.77.50.3",
+   "10.77.50.4",
+   "10.77.50.5",
+   "10.77.50.6",
+   "10.77.50.7",
+   "10.77.50.8",
+   "10.77.50.9",
+   "10.77.50.10",
+   "10.77.50.11",
+   "10.77.50.12"
+  ],
+  "shared_address": "10.77.60.1",
+  "verified_crawler": "10.77.66.7",
+  "fake_crawler": "10.77.70.9"
+ }
+}

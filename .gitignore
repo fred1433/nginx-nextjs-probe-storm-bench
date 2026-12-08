@@ -1,0 +1,4 @@
+runtime/
+app/node_modules/
+app/.next/
+.DS_Store

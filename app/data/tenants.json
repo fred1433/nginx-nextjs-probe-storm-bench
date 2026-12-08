@@ -1,0 +1,31 @@
+{
+  "client-a.test": {
+    "id": "a",
+    "name": "Alder & Pine Outfitters",
+    "color": "#2f5d46",
+    "logo": "/brand/alder-pine.svg",
+    "videos": {
+      "waxing-a-canvas-jacket": "Waxing a canvas jacket",
+      "choosing-a-day-pack": "Choosing a day pack",
+      "lacing-boots-for-descent": "Lacing boots for a long descent"
+    },
+    "articles": {
+      "spring-trail-checklist": "A spring trail checklist",
+      "repairing-a-zip": "Repairing a stuck zip in the field"
+    }
+  },
+  "client-b.test": {
+    "id": "b",
+    "name": "Kestrel Rowing Club",
+    "color": "#1d4e89",
+    "logo": "/brand/kestrel.svg",
+    "videos": {
+      "catch-timing-drill": "The catch timing drill",
+      "rigging-a-single": "Rigging a single scull"
+    },
+    "articles": {
+      "winter-ergs": "Winter erg sessions that hold up",
+      "regatta-day": "What to pack for regatta day"
+    }
+  }
+}

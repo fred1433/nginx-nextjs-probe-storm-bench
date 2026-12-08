@@ -1,0 +1,53 @@
+# Probe storm bench: Nginx in front of a Next.js app, a replay client with many source addresses.
+# Everything stays on this machine: the only published port is 127.0.0.1:8080 (Nginx).
+name: probe-storm-bench
+
+networks:
+  bench:
+    ipam:
+      config:
+        - subnet: 10.77.0.0/16
+          ip_range: 10.77.0.0/24      # Docker hands out addresses here; the replay client uses the rest
+
+services:
+  app:
+    build: ./app
+    image: probe-storm-bench/app:1
+    environment:
+      HITS_LOG: /runtime/next-hits.jsonl
+    volumes:
+      - ./runtime:/runtime
+    networks:
+      bench: { ipv4_address: 10.77.0.20 }
+    cpus: 1.0
+    mem_limit: 768m
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get({host:'127.0.0.1',port:3000,path:'/robots.txt',headers:{host:'client-a.test'}},r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))"]
+      interval: 2s
+      retries: 30
+
+  edge:
+    image: nginx:1.31.10
+    command: ["nginx", "-c", "/etc/nginx/bench/${VARIANT:-shield-njs}.conf", "-g", "daemon off;"]
+    volumes:
+      - ./nginx:/etc/nginx/bench:ro
+      - ./runtime:/var/log/bench
+    ports:
+      - "127.0.0.1:8080:80"
+    networks:
+      bench: { ipv4_address: 10.77.0.10 }
+    cpus: 1.0
+    mem_limit: 256m
+    depends_on:
+      app: { condition: service_healthy }
+
+  replay:
+    build: ./replay
+    image: probe-storm-bench/replay:1
+    profiles: ["replay"]
+    cap_add: ["NET_ADMIN"]          # to add the extra source addresses to its own interface
+    volumes:
+      - ./runtime:/runtime
+      - ./results:/results
+    networks:
+      bench: { ipv4_address: 10.77.0.30 }

@@ -1,0 +1,4543 @@
+{
+ "runs": [
+  {
+   "run": "baseline-10",
+   "variant": "baseline",
+   "spread": 10,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 1800
+   },
+   "known_families": {
+    "sent": 880,
+    "reached_next": 880
+   },
+   "random_families": {
+    "sent": 920,
+    "reached_next": 920
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 275,
+     "reached_next": 275,
+     "answers": {
+      "404": 275
+     }
+    },
+    "known-probe": {
+     "sent": 605,
+     "reached_next": 605,
+     "answers": {
+      "404": 605
+     }
+    },
+    "random-route": {
+     "sent": 292,
+     "reached_next": 292,
+     "answers": {
+      "404": 292
+     }
+    },
+    "random-word": {
+     "sent": 314,
+     "reached_next": 314,
+     "answers": {
+      "404": 314
+     }
+    },
+    "random-file": {
+     "sent": 314,
+     "reached_next": 314,
+     "answers": {
+      "404": 314
+     }
+    }
+   },
+   "sequence": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20
+    ],
+    "storm_reached_next": [
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "shared-address": {
+     "run": 114,
+     "ok": 114,
+     "by_host": {
+      "client-a.test": {
+       "run": 56,
+       "ok": 56
+      },
+      "client-b.test": {
+       "run": 58,
+       "ok": 58
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 16,
+     "ok": 16,
+     "by_host": {
+      "client-a.test": {
+       "run": 8,
+       "ok": 8
+      },
+      "client-b.test": {
+       "run": 8,
+       "ok": 8
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 369,
+    "ok": 369
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 408,
+    "refused_after_requests": null,
+    "refused_after_seconds": null
+   },
+   "forged_xff": {
+    "sent": 93,
+    "logged": 93,
+    "kept_real_address": 93,
+    "given_crawler_exemption": 0
+   },
+   "ban": null,
+   "legit_requests": {
+    "sent": 1950,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "baseline-100",
+   "variant": "baseline",
+   "spread": 100,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 1800
+   },
+   "known_families": {
+    "sent": 880,
+    "reached_next": 880
+   },
+   "random_families": {
+    "sent": 920,
+    "reached_next": 920
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 277,
+     "reached_next": 277,
+     "answers": {
+      "404": 277
+     }
+    },
+    "known-probe": {
+     "sent": 603,
+     "reached_next": 603,
+     "answers": {
+      "404": 603
+     }
+    },
+    "random-route": {
+     "sent": 294,
+     "reached_next": 294,
+     "answers": {
+      "404": 294
+     }
+    },
+    "random-word": {
+     "sent": 313,
+     "reached_next": 313,
+     "answers": {
+      "404": 313
+     }
+    },
+    "random-file": {
+     "sent": 313,
+     "reached_next": 313,
+     "answers": {
+      "404": 313
+     }
+    }
+   },
+   "sequence": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20
+    ],
+    "storm_reached_next": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     14,
+     26,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     20,
+     20,
+     21,
+     20,
+     20
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "shared-address": {
+     "run": 114,
+     "ok": 114,
+     "by_host": {
+      "client-a.test": {
+       "run": 56,
+       "ok": 56
+      },
+      "client-b.test": {
+       "run": 58,
+       "ok": 58
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 16,
+     "ok": 16,
+     "by_host": {
+      "client-a.test": {
+       "run": 8,
+       "ok": 8
+      },
+      "client-b.test": {
+       "run": 8,
+       "ok": 8
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 369,
+    "ok": 369
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 408,
+    "refused_after_requests": null,
+    "refused_after_seconds": null
+   },
+   "forged_xff": {
+    "sent": 92,
+    "logged": 92,
+    "kept_real_address": 92,
+    "given_crawler_exemption": 0
+   },
+   "ban": null,
+   "legit_requests": {
+    "sent": 1950,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "baseline-400",
+   "variant": "baseline",
+   "spread": 400,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 1800
+   },
+   "known_families": {
+    "sent": 877,
+    "reached_next": 877
+   },
+   "random_families": {
+    "sent": 923,
+    "reached_next": 923
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 272,
+     "reached_next": 272,
+     "answers": {
+      "404": 272
+     }
+    },
+    "known-probe": {
+     "sent": 605,
+     "reached_next": 605,
+     "answers": {
+      "404": 605
+     }
+    },
+    "random-route": {
+     "sent": 294,
+     "reached_next": 294,
+     "answers": {
+      "404": 294
+     }
+    },
+    "random-word": {
+     "sent": 317,
+     "reached_next": 317,
+     "answers": {
+      "404": 317
+     }
+    },
+    "random-file": {
+     "sent": 312,
+     "reached_next": 312,
+     "answers": {
+      "404": 312
+     }
+    }
+   },
+   "sequence": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19
+    ],
+    "storm_reached_next": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     19,
+     21,
+     21,
+     20,
+     20,
+     19,
+     21,
+     18,
+     22,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "shared-address": {
+     "run": 111,
+     "ok": 111,
+     "by_host": {
+      "client-a.test": {
+       "run": 56,
+       "ok": 56
+      },
+      "client-b.test": {
+       "run": 55,
+       "ok": 55
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 16,
+     "ok": 16,
+     "by_host": {
+      "client-a.test": {
+       "run": 8,
+       "ok": 8
+      },
+      "client-b.test": {
+       "run": 8,
+       "ok": 8
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 366,
+    "ok": 366
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 408,
+    "refused_after_requests": null,
+    "refused_after_seconds": null
+   },
+   "forged_xff": {
+    "sent": 92,
+    "logged": 92,
+    "kept_real_address": 92,
+    "given_crawler_exemption": 0
+   },
+   "ban": null,
+   "legit_requests": {
+    "sent": 1932,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "shield-10",
+   "variant": "shield",
+   "spread": 10,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 920
+   },
+   "known_families": {
+    "sent": 880,
+    "reached_next": 0
+   },
+   "random_families": {
+    "sent": 920,
+    "reached_next": 920
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 275,
+     "reached_next": 0,
+     "answers": {
+      "closed": 275
+     }
+    },
+    "known-probe": {
+     "sent": 605,
+     "reached_next": 0,
+     "answers": {
+      "closed": 605
+     }
+    },
+    "random-route": {
+     "sent": 292,
+     "reached_next": 292,
+     "answers": {
+      "404": 292
+     }
+    },
+    "random-word": {
+     "sent": 314,
+     "reached_next": 314,
+     "answers": {
+      "404": 314
+     }
+    },
+    "random-file": {
+     "sent": 314,
+     "reached_next": 314,
+     "answers": {
+      "404": 314
+     }
+    }
+   },
+   "sequence": "rcrrrrcrcrrccrcrccccrccrrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcccrrrrrrrcrccrcrrcrcrrrrcccrrcrcccrrcrrccrrcrrrrrrrcccccrcrcrrrrrcrcrcccccrccccrccrrrcrccccrcrcccrrcccrrrcrcrcrcccccrcccccrrrrcccrcccrrrrcccrrcrccccrcrrrrrcrccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrcrrcrcccrcccrrcrccrccrrrrcccccrcrccrcrrrccrcccccccrrccrrrrrrrrrcccrcrccrrrcrrrccrrrrrrcccrcrcrccrrrrrcrrccrrrrrrccrrcrcrrrccrrrrrrrcrcrrrrrrrrccccrrrcrrrcrcccrccrrrccccrcrrrcccccrrrrrrcrrrcrrcccrcrrcrrrrccrrccrcrrrcccccrrrccrcrrcrccrrrrrrcrrccccrcrrccrcrccrccrcrccccrrcccrccrcrcrrrrccrcccccccrccrrcrrrcrrrccrrcrcrrcccrrrcrcccccrrcrcccrrrrrrrcrccrrcrrrrrccrrccccrrcrrrcccrcrccrcccrcccrccrrrcccrrcrrrcrrrrcrrccrrccccrrcrcrrrrrccrcccccccrccrccccrcrrcccrrrcrrccrrrrccrccrcccrcrccrcrcccrrccrccccrrrcrrccrrrccrrcrcrrrcrcrrrrcrccccrrccrrcrrcrccrcrccrccrcccccrrrrccrrcccrrcrrrrccrcccrccrrcrrrrcrcrccccccrrrrccrcrcrrrcrrccrcrcccrrcrrcrcrrrrrcrrrcrrrccrrrccrcccrrrccrcrrcrrccrcrcrcrcrrrccccccrccrrcrcrrcccrrrcrrcrccrcrrrrrcccrrccrrcrrrrrccrccrrccrcrrccrccrcccrrcrcrrcrrrrrrccrccrccc",
+   "per_second": {
+    "storm_sent": [
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20
+    ],
+    "storm_reached_next": [
+     10,
+     10,
+     9,
+     7,
+     12,
+     10,
+     8,
+     8,
+     9,
+     13,
+     11,
+     14,
+     8,
+     12,
+     14,
+     11,
+     9,
+     5,
+     13,
+     9,
+     8,
+     6,
+     10,
+     10,
+     12,
+     10,
+     7,
+     11,
+     11,
+     12,
+     10,
+     7,
+     15,
+     10,
+     12,
+     11,
+     13,
+     7,
+     7,
+     13,
+     9,
+     12,
+     11,
+     13,
+     9,
+     7,
+     9,
+     6,
+     11,
+     12,
+     14,
+     8,
+     9,
+     8,
+     12,
+     13,
+     14,
+     13,
+     13,
+     10,
+     12,
+     11,
+     9,
+     12,
+     7,
+     7,
+     12,
+     9,
+     13,
+     10,
+     7,
+     13,
+     9,
+     7,
+     10,
+     8,
+     12,
+     11,
+     7,
+     12,
+     9,
+     11,
+     12,
+     11,
+     11,
+     9,
+     12,
+     10,
+     9,
+     11
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "shared-address": {
+     "run": 112,
+     "ok": 112,
+     "by_host": {
+      "client-a.test": {
+       "run": 56,
+       "ok": 56
+      },
+      "client-b.test": {
+       "run": 56,
+       "ok": 56
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 16,
+     "ok": 16,
+     "by_host": {
+      "client-a.test": {
+       "run": 8,
+       "ok": 8
+      },
+      "client-b.test": {
+       "run": 8,
+       "ok": 8
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 367,
+    "ok": 367
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 408,
+    "refused_after_requests": null,
+    "refused_after_seconds": null
+   },
+   "forged_xff": {
+    "sent": 93,
+    "logged": 93,
+    "kept_real_address": 93,
+    "given_crawler_exemption": 0
+   },
+   "ban": null,
+   "legit_requests": {
+    "sent": 1938,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "shield-100",
+   "variant": "shield",
+   "spread": 100,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 920
+   },
+   "known_families": {
+    "sent": 880,
+    "reached_next": 0
+   },
+   "random_families": {
+    "sent": 920,
+    "reached_next": 920
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 277,
+     "reached_next": 0,
+     "answers": {
+      "closed": 277
+     }
+    },
+    "known-probe": {
+     "sent": 603,
+     "reached_next": 0,
+     "answers": {
+      "closed": 603
+     }
+    },
+    "random-route": {
+     "sent": 294,
+     "reached_next": 294,
+     "answers": {
+      "404": 294
+     }
+    },
+    "random-word": {
+     "sent": 313,
+     "reached_next": 313,
+     "answers": {
+      "404": 313
+     }
+    },
+    "random-file": {
+     "sent": 313,
+     "reached_next": 313,
+     "answers": {
+      "404": 313
+     }
+    }
+   },
+   "sequence": "ccrrrcrccrccccrccrrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcccrrrrrrrcrccrcrrcrcrrrrcccrrcrcccrrcrrccrrcrrrrrrrcccccrcrcrrrrrcrcrcccccrccccrccrrrcrccccrcrcccrrcccrrrcrcrcrcccccrcccccrrrrcccrcccrrrrcccrrcrccccrcrrrrrcrccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrcrrcrcccrcccrrcrccrccrrrrcccccrcrccrcrrrccrcccccccrrccrrrrrrrrrcccrcrccrrrcrrrccrrrrrrcccrcrcrccrrrrrcrrccrrrrrrccrrcrcrrrccrrrrrrrcrcrrrrrrrrccccrrrcrrrcrcccrccrrrccccrcrrrcccccrrrrrrcrrrcrrcccrcrrcrrrrccrrccrcrrrcccccrrrccrcrrcrccrrrrrrcrrccccrcrrccrcrccrccrcrccccrrcccrccrcrcrrrrccrcccccccrccrrcrrrcrrrccrrcrcrrcccrrrcrcccccrrcrcccrrrrrrrcrccrrcrrrrrccrrccccrrcrrrcccrcrccrcccrcccrccrrrcccrrcrrrcrrrrcrrccrrccccrrcrcrrrrrccrcccccccrccrccccrcrrcccrrrcrrccrrrrccrccrcccrcrccrcrcccrrccrccccrrrcrrccrrrccrrcrcrrrcrcrrrrcrccccrrccrrcrrcrccrcrccrccrcccccrrrrccrrcccrrcrrrrccrcccrccrrcrrrrcrcrccccccrrrrccrcrcrrrcrrccrcrcccrrcrrcrcrrrrrcrrrcrrrccrrrccrcccrrrccrcrrcrrccrcrcrcrcrrrccccccrccrrcrcrrcccrrrcrrcrccrcrrrrrcccrrccrrcrrrrrccrccrrccrcrrccrccrcccrrcrcrrcrrrrrrccrccrcccrrrrcr",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20
+    ],
+    "storm_reached_next": [
+     9,
+     9,
+     7,
+     8,
+     14,
+     7,
+     10,
+     7,
+     9,
+     13,
+     14,
+     11,
+     10,
+     12,
+     15,
+     9,
+     6,
+     8,
+     10,
+     10,
+     9,
+     8,
+     11,
+     8,
+     14,
+     8,
+     6,
+     12,
+     13,
+     10,
+     10,
+     8,
+     14,
+     9,
+     11,
+     14,
+     11,
+     7,
+     8,
+     12,
+     10,
+     13,
+     10,
+     12,
+     8,
+     9,
+     7,
+     9,
+     10,
+     13,
+     12,
+     9,
+     9,
+     9,
+     13,
+     11,
+     14,
+     14,
+     12,
+     8,
+     13,
+     11,
+     13,
+     8,
+     7,
+     8,
+     12,
+     9,
+     14,
+     8,
+     10,
+     11,
+     7,
+     9,
+     10,
+     8,
+     12,
+     10,
+     9,
+     9,
+     11,
+     10,
+     13,
+     11,
+     11,
+     9,
+     11,
+     11,
+     10,
+     12
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "shared-address": {
+     "run": 111,
+     "ok": 111,
+     "by_host": {
+      "client-a.test": {
+       "run": 56,
+       "ok": 56
+      },
+      "client-b.test": {
+       "run": 55,
+       "ok": 55
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 16,
+     "ok": 16,
+     "by_host": {
+      "client-a.test": {
+       "run": 8,
+       "ok": 8
+      },
+      "client-b.test": {
+       "run": 8,
+       "ok": 8
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 366,
+    "ok": 366
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 408,
+    "refused_after_requests": null,
+    "refused_after_seconds": null
+   },
+   "forged_xff": {
+    "sent": 92,
+    "logged": 92,
+    "kept_real_address": 92,
+    "given_crawler_exemption": 0
+   },
+   "ban": null,
+   "legit_requests": {
+    "sent": 1932,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "shield-400",
+   "variant": "shield",
+   "spread": 400,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 923
+   },
+   "known_families": {
+    "sent": 877,
+    "reached_next": 0
+   },
+   "random_families": {
+    "sent": 923,
+    "reached_next": 923
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 272,
+     "reached_next": 0,
+     "answers": {
+      "closed": 272
+     }
+    },
+    "known-probe": {
+     "sent": 605,
+     "reached_next": 0,
+     "answers": {
+      "closed": 605
+     }
+    },
+    "random-route": {
+     "sent": 294,
+     "reached_next": 294,
+     "answers": {
+      "404": 294
+     }
+    },
+    "random-word": {
+     "sent": 317,
+     "reached_next": 317,
+     "answers": {
+      "404": 317
+     }
+    },
+    "random-file": {
+     "sent": 312,
+     "reached_next": 312,
+     "answers": {
+      "404": 312
+     }
+    }
+   },
+   "sequence": "rrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcccrrrrrrrcrccrcrrcrcrrrrcccrrcrcccrrcrrccrrcrrrrrrrcccccrcrcrrrrrcrcrcccccrccccrccrrrcrccccrcrcccrrcccrrrcrcrcrcccccrcccccrrrrcccrcccrrrrcccrrcrccccrcrrrrrcrccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrcrrcrcccrcccrrcrccrccrrrrcccccrcrccrcrrrccrcccccccrrccrrrrrrrrrcccrcrccrrrcrrrccrrrrrrcccrcrcrccrrrrrcrrccrrrrrrccrrcrcrrrccrrrrrrrcrcrrrrrrrrccccrrrcrrrcrcccrccrrrccccrcrrrcccccrrrrrrcrrrcrrcccrcrrcrrrrccrrccrcrrrcccccrrrccrcrrcrccrrrrrrcrrccccrcrrccrcrccrccrcrccccrrcccrccrcrcrrrrccrcccccccrccrrcrrrcrrrccrrcrcrrcccrrrcrcccccrrcrcccrrrrrrrcrccrrcrrrrrccrrccccrrcrrrcccrcrccrcccrcccrccrrrcccrrcrrrcrrrrcrrccrrccccrrcrcrrrrrccrcccccccrccrccccrcrrcccrrrcrrccrrrrccrccrcccrcrccrcrcccrrccrccccrrrcrrccrrrccrrcrcrrrcrcrrrrcrccccrrccrrcrrcrccrcrccrccrcccccrrrrccrrcccrrcrrrrccrcccrccrrcrrrrcrcrccccccrrrrccrcrcrrrcrrccrcrcccrrcrrcrcrrrrrcrrrcrrrccrrrccrcccrrrccrcrrcrrccrcrcrcrcrrrccccccrccrrcrcrrcccrrrcrrcrccrcrrrrrcccrrccrrcrrrrrccrccrrccrcrrccrccrcccrrcrcrrcrrrrrrccrccrcccrrrrcrcrrrrrcrccrccrcrc",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19
+    ],
+    "storm_reached_next": [
+     11,
+     7,
+     8,
+     13,
+     9,
+     8,
+     8,
+     9,
+     12,
+     14,
+     12,
+     10,
+     12,
+     14,
+     9,
+     8,
+     7,
+     11,
+     10,
+     7,
+     7,
+     11,
+     10,
+     13,
+     7,
+     8,
+     11,
+     13,
+     10,
+     10,
+     9,
+     14,
+     10,
+     11,
+     12,
+     13,
+     6,
+     8,
+     12,
+     10,
+     11,
+     11,
+     12,
+     10,
+     7,
+     8,
+     9,
+     10,
+     13,
+     12,
+     9,
+     7,
+     8,
+     14,
+     12,
+     14,
+     14,
+     13,
+     9,
+     11,
+     13,
+     9,
+     11,
+     7,
+     7,
+     13,
+     7,
+     15,
+     9,
+     8,
+     12,
+     8,
+     10,
+     8,
+     9,
+     12,
+     11,
+     8,
+     9,
+     9,
+     12,
+     12,
+     12,
+     10,
+     8,
+     12,
+     12,
+     8,
+     13,
+     11
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "shared-address": {
+     "run": 106,
+     "ok": 106,
+     "by_host": {
+      "client-a.test": {
+       "run": 53,
+       "ok": 53
+      },
+      "client-b.test": {
+       "run": 53,
+       "ok": 53
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 14,
+     "ok": 14,
+     "by_host": {
+      "client-a.test": {
+       "run": 7,
+       "ok": 7
+      },
+      "client-b.test": {
+       "run": 7,
+       "ok": 7
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 358,
+    "ok": 358
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 357,
+    "refused_after_requests": null,
+    "refused_after_seconds": null
+   },
+   "forged_xff": {
+    "sent": 92,
+    "logged": 92,
+    "kept_real_address": 92,
+    "given_crawler_exemption": 0
+   },
+   "ban": null,
+   "legit_requests": {
+    "sent": 1845,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "shield-njs-10",
+   "variant": "shield-njs",
+   "spread": 10,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 31
+   },
+   "known_families": {
+    "sent": 880,
+    "reached_next": 0
+   },
+   "random_families": {
+    "sent": 920,
+    "reached_next": 31
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 275,
+     "reached_next": 0,
+     "answers": {
+      "closed": 275
+     }
+    },
+    "known-probe": {
+     "sent": 605,
+     "reached_next": 0,
+     "answers": {
+      "closed": 605
+     }
+    },
+    "random-route": {
+     "sent": 292,
+     "reached_next": 11,
+     "answers": {
+      "closed": 281,
+      "404": 11
+     }
+    },
+    "random-word": {
+     "sent": 314,
+     "reached_next": 11,
+     "answers": {
+      "closed": 303,
+      "404": 11
+     }
+    },
+    "random-file": {
+     "sent": 314,
+     "reached_next": 9,
+     "answers": {
+      "closed": 305,
+      "404": 9
+     }
+    }
+   },
+   "sequence": "rcrrrrcrcrrccrcrccccrccrrrmcrccrrcrcmmcrrrcccrmmrcrrmcmcmmcmccmrmcmmrmrcmcmmmmrmrcmmmmmmrmcmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20
+    ],
+    "storm_reached_next": [
+     10,
+     9,
+     6,
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "shared-address": {
+     "run": 111,
+     "ok": 111,
+     "by_host": {
+      "client-a.test": {
+       "run": 56,
+       "ok": 56
+      },
+      "client-b.test": {
+       "run": 55,
+       "ok": 55
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 16,
+     "ok": 16,
+     "by_host": {
+      "client-a.test": {
+       "run": 8,
+       "ok": 8
+      },
+      "client-b.test": {
+       "run": 8,
+       "ok": 8
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 366,
+    "ok": 366
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 391,
+    "refused_after_requests": 48,
+    "refused_after_seconds": 13.2
+   },
+   "forged_xff": {
+    "sent": 93,
+    "logged": 93,
+    "kept_real_address": 93,
+    "given_crawler_exemption": 0
+   },
+   "ban": {
+    "addresses": 10,
+    "banned": 10,
+    "median_seconds": 3.0,
+    "p90_seconds": 5.0
+   },
+   "legit_requests": {
+    "sent": 1932,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "shield-njs-100",
+   "variant": "shield-njs",
+   "spread": 100,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 293
+   },
+   "known_families": {
+    "sent": 880,
+    "reached_next": 0
+   },
+   "random_families": {
+    "sent": 920,
+    "reached_next": 293
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 277,
+     "reached_next": 0,
+     "answers": {
+      "closed": 277
+     }
+    },
+    "known-probe": {
+     "sent": 603,
+     "reached_next": 0,
+     "answers": {
+      "closed": 603
+     }
+    },
+    "random-route": {
+     "sent": 294,
+     "reached_next": 91,
+     "answers": {
+      "closed": 203,
+      "404": 91
+     }
+    },
+    "random-word": {
+     "sent": 313,
+     "reached_next": 103,
+     "answers": {
+      "closed": 210,
+      "404": 103
+     }
+    },
+    "random-file": {
+     "sent": 313,
+     "reached_next": 99,
+     "answers": {
+      "closed": 214,
+      "404": 99
+     }
+    }
+   },
+   "sequence": "ccrrrcrccrccccrccrrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrcrrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccmrcmrrmcrcrrccrcrrrcrrrcrcccrcmcrrrrrmccccrcrrmcrmcmccrrmrcrcrrrrrmcccrrrcrrrrrcrcmrrcmrrcrcrcccrcccmrrmcrmccmrrmmrrccrcccrccmmcccmmcrcrrmmccmrccrmcrmrmrmrcmcrcmrrcccmmcmrrrcrccrrmrcmrcrmccmcccrmmcrmmmrrmccmmmmrcmmrrcmccmccccmmmrrmmmcmcrmmrmmccrrmcrmcmcmrcmmcrmrrcrmmmmmrrrrcccrrmrmmcmrmcrmrcccmmccmmmccmcmmmmmrmmmcccmcmmcmmrmmmccmmmmmmcmmcmmrmcrmcrmmmrmccmmmrmccrrmmmmmrrrcmcrrrmcmmcmrmmcmcmccmmrrmmmmmmrmmmmmcmmmrmcmmmmmmmrmmmrmmmmmmmrmmrmmrmmcmmcmmmrmcmmmmrmmccrmmmmmrrrrmrccrmcmmmmcmmmmmmrmmmrcmmmmmmcmmmmmcmmmrmmmmmmmmmcmmmcmmmmmmmcmmrmmcmmmmmrmmmcmrmmmmrmmcmrmmmmmrrrrmccmcmrmmmmmmmmmmmcmmmrmmmmmmmrmmmmmcmmmrmmmmmmmmmmmmmmmmmmmmmmmmrmmcmmmmmrmmmmmcmmmmrmmmmcmmmmmcrrrmrmmcmcmmmmmmmmmmmmmmmcmmmmmmmrmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmcmmmmmmmmmmrmmmmrmmmmmrrcrmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmcmmmmcmmmmmrrrrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmrccrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmcrcrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmcccrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrrmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmm",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20
+    ],
+    "storm_reached_next": [
+     9,
+     9,
+     7,
+     8,
+     14,
+     7,
+     10,
+     7,
+     9,
+     13,
+     10,
+     12,
+     9,
+     9,
+     13,
+     6,
+     6,
+     6,
+     6,
+     9,
+     4,
+     5,
+     5,
+     5,
+     9,
+     1,
+     2,
+     3,
+     4,
+     7,
+     3,
+     3,
+     3,
+     3,
+     6,
+     2,
+     1,
+     2,
+     3,
+     5,
+     2,
+     1,
+     2,
+     1,
+     4,
+     1,
+     1,
+     0,
+     2,
+     3,
+     0,
+     1,
+     0,
+     0,
+     4,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "shared-address": {
+     "run": 110,
+     "ok": 110,
+     "by_host": {
+      "client-a.test": {
+       "run": 55,
+       "ok": 55
+      },
+      "client-b.test": {
+       "run": 55,
+       "ok": 55
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 16,
+     "ok": 16,
+     "by_host": {
+      "client-a.test": {
+       "run": 8,
+       "ok": 8
+      },
+      "client-b.test": {
+       "run": 8,
+       "ok": 8
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 365,
+    "ok": 365
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 391,
+    "refused_after_requests": 48,
+    "refused_after_seconds": 14.1
+   },
+   "forged_xff": {
+    "sent": 92,
+    "logged": 92,
+    "kept_real_address": 92,
+    "given_crawler_exemption": 0
+   },
+   "ban": {
+    "addresses": 100,
+    "banned": 99,
+    "median_seconds": 25.0,
+    "p90_seconds": 50.0
+   },
+   "legit_requests": {
+    "sent": 1926,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "shield-njs-400",
+   "variant": "shield-njs",
+   "spread": 400,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 798
+   },
+   "known_families": {
+    "sent": 877,
+    "reached_next": 0
+   },
+   "random_families": {
+    "sent": 923,
+    "reached_next": 798
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 272,
+     "reached_next": 0,
+     "answers": {
+      "closed": 272
+     }
+    },
+    "known-probe": {
+     "sent": 605,
+     "reached_next": 0,
+     "answers": {
+      "closed": 605
+     }
+    },
+    "random-route": {
+     "sent": 294,
+     "reached_next": 250,
+     "answers": {
+      "closed": 44,
+      "404": 250
+     }
+    },
+    "random-word": {
+     "sent": 317,
+     "reached_next": 282,
+     "answers": {
+      "closed": 35,
+      "404": 282
+     }
+    },
+    "random-file": {
+     "sent": 312,
+     "reached_next": 266,
+     "answers": {
+      "closed": 46,
+      "404": 266
+     }
+    }
+   },
+   "sequence": "rrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcmcrrrrrrmcrccrcrrcrcrrmrcccrrcrcccrrcrrmmrmcrmmrrrrcccccrcrcrrrmrcrcmcccccrccccrccrrrcrccccmmrmccrrcccmrrcrcrmrmccmcrcccccrmrrcccrcccmrrrcmcrrcrmcccrmmrrrrcmccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrmrrmrcccrcccrrcmccrccrrrrcccccrcrccrcrrrccrcccccmcrrccrrrrrrrrrcccrmrccrrrcrrrccrrmrrrmccrcrcrccrrrrrcrrccrrrmrrccrmcrmmrrccrrrrrrrmrcrmrrrrrrcccmrrrcrrrmmmccrccrrrmcccrcrrmcmmcmmrmrrrcrmrcrrcccrcrrcmmrrccrrmcrmmrrccmcmrrmcmrmrrcrmmrrrrrrmmrmccmmcrrccrcmmcrccrcrmcccrmcmmrccmmrmrmrrccrcccmmmmrmmmrcrmmmrrrccrmcmcrmcccmmrmrmccmmrrmrcmcrrrmmrrcrmmrmcmmrrrcmmrccccrmcrmrcccrmrccrcccrcccrccrrrcccrmcrrmcrmrrmrrmcrmcmccrmcmcmmrrrccmmmmccccrccrcccmrmrrccmrrrcrrccrrrrccrccrmccrcrccrcrcmcrmccrmmmcmrrcrmccrrrmcrrmrcrmrcrcrmmrmmccmcrrccrrcmrcrmcrcrccrcmmcccmcrrmmmcrrcccrrmrmrrmcrmcmmcmmrmrrrmcmcrccmcmcrrrrmmrcrmrrmcrmmcrmrmcmrrmrmcmcrmrmmcrrrcrmmcmmrmmmrcccrrmmcrmrrcrmccrcmmmmrcrmmcmcmccmccmmmmmmmcmmmrmcmmmrccmmrmmmrcmmrmmmrmcmmrmmccmccmrccrmmrccrmmrmcmmrcrcmmcrrrmrmccmccrmcmrrrrmmmrrmrrcrccrmcmcmc",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     20,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20
+    ],
+    "storm_reached_next": [
+     11,
+     7,
+     8,
+     13,
+     9,
+     8,
+     8,
+     9,
+     12,
+     14,
+     12,
+     10,
+     12,
+     14,
+     9,
+     8,
+     7,
+     11,
+     10,
+     7,
+     7,
+     11,
+     10,
+     13,
+     7,
+     8,
+     12,
+     12,
+     10,
+     10,
+     9,
+     14,
+     10,
+     11,
+     12,
+     13,
+     6,
+     8,
+     12,
+     10,
+     11,
+     9,
+     9,
+     8,
+     6,
+     7,
+     7,
+     9,
+     12,
+     12,
+     9,
+     7,
+     7,
+     14,
+     11,
+     13,
+     12,
+     12,
+     7,
+     9,
+     9,
+     8,
+     8,
+     5,
+     6,
+     7,
+     5,
+     10,
+     6,
+     7,
+     9,
+     3,
+     10,
+     8,
+     7,
+     10,
+     7,
+     5,
+     8,
+     5,
+     10,
+     7,
+     7,
+     7,
+     0,
+     4,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "shared-address": {
+     "run": 112,
+     "ok": 112,
+     "by_host": {
+      "client-a.test": {
+       "run": 56,
+       "ok": 56
+      },
+      "client-b.test": {
+       "run": 56,
+       "ok": 56
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 16,
+     "ok": 16,
+     "by_host": {
+      "client-a.test": {
+       "run": 8,
+       "ok": 8
+      },
+      "client-b.test": {
+       "run": 8,
+       "ok": 8
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 367,
+    "ok": 367
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 391,
+    "refused_after_requests": 48,
+    "refused_after_seconds": 14.4
+   },
+   "forged_xff": {
+    "sent": 92,
+    "logged": 92,
+    "kept_real_address": 92,
+    "given_crawler_exemption": 0
+   },
+   "ban": {
+    "addresses": 400,
+    "banned": 141,
+    "median_seconds": 60.0,
+    "p90_seconds": 80.0
+   },
+   "legit_requests": {
+    "sent": 1938,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "shield-njs-400-300s",
+   "variant": "shield-njs",
+   "spread": 400,
+   "rate": 20.0,
+   "duration": 300.0,
+   "storm": {
+    "sent": 6000,
+    "reached_next": 1156
+   },
+   "known_families": {
+    "sent": 2928,
+    "reached_next": 0
+   },
+   "random_families": {
+    "sent": 3072,
+    "reached_next": 1156
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 895,
+     "reached_next": 0,
+     "answers": {
+      "closed": 895
+     }
+    },
+    "known-probe": {
+     "sent": 2033,
+     "reached_next": 0,
+     "answers": {
+      "closed": 2033
+     }
+    },
+    "random-route": {
+     "sent": 1016,
+     "reached_next": 373,
+     "answers": {
+      "closed": 643,
+      "404": 373
+     }
+    },
+    "random-word": {
+     "sent": 1039,
+     "reached_next": 389,
+     "answers": {
+      "closed": 650,
+      "404": 389
+     }
+    },
+    "random-file": {
+     "sent": 1017,
+     "reached_next": 394,
+     "answers": {
+      "closed": 623,
+      "404": 394
+     }
+    }
+   },
+   "sequence": "rrrccrccrrcrccrcrrrcccrccrcrrrcccrrcccccrccccrcrcccrcrrrcrcccrcrrrrccrrrcrrcrrrcrrcrrrcccrcrrccccrccccccrccrrccrrcrcrrcrcrrcrcrcccccrccrrcccrccrcrrrccrccccrrrcccrrrrrrrrrccrrccrccccrrrrcrrrrrccrrcrrrrcrcrrccrcrrrcrrrcrcccrcccrrrrrcccccrcrrrcrrcrccrrcrcrcrrrrrrcccrrrcrrrrrcrcrrrcrrrcrcrcccrccccrrrcrrccrrrccrrccrcccrccccccccccrcrrcrcccrccrrcrrrrrrrcrcrccrrcccccccrrrcrccrrrrccrcrcccccccrrccrcrrrrccccrrcrcccrrcrcccccccrrcrrccrcccrrrrrcccrrrcrrccccrccccrrrrcrcrrcrrrrrcccrrcrcrcrrrcrrrccccrccrrrcccccrrrrrccccccrcccccrrccrcccrrrcrcrrccrrrcrrcrccrrrccrrrrcccrrrrcrrrrrcccrrrcccrccrcrcrcrccrrrrcrrcccrccrrccrcrrcccccccrcrrrcrcrrcrccrrrrrrrrrcrrccrcrrcccrrrcrccrcrccrrrrrrrccrccrcrccrccrrcrrcrrccrrrcrcrrrrccrrrrcrrrcrcrccrrcccccrcrccccrrrccrcccrrrcccrccccrrccrrccccrrrrrrccrcrrrrccrccrccccrccrrcrrrcrrrcrcrcmcrrrrrrmcrccrcrrcrcrrmrcccrrcrcccrrcrrmmrmcrmmrrrrcccccrcrcrrrmrcrcmcccccrccccrccrrrcrccccmmrmccrrcccmrrcrcrmrmccmcrcccccrmrrcccrcccmrrrcmcrrcrmcccrmmrrrrcmccrrcrccrcrrrrrcrrrcrcrrrrcrrrrrccrrccccrcrrmrrmrcccrcccrrcmccrccrrrrcccccrcrccrcrrrccrcccccmcrrccrrrrrrrrrcccrmrccrrrcrrrccrrmrrrmccrcrcrccrrrrrcrrccrrrmrrccrmcrmmrrccrrrrrrrmrcrmrrrrrrcccmrrrcrrrmmmccrccrrrmcccrcrrmcmmcmmrmrrrcrmrcrrcccrcrrcmmrrccrrmcrmmrrccmcmrrmcmrmrrcrmmrrrrrrmmrmccmmcrrccrcmmcrccrcrmcccrmcmmrccmmrmrmrrccrcccmmmmrmmmrcrmmmrrrccrmcmcrmcccmmrmrmccmmrrmrcmcrrrmmrrcrmmrmcmmrrrcmmrccccrmcrmrcccrmrccrcccrcccrccrrrcccrmcrrmcrmrrmrrmcrmcmccrmcmcmmrrrccmmmmccccrccrcccmrmrrccmrrrcrrccrrrrccrccrmccrcrccrcrcmcrmccrmmmcmrrcrmccrrrmcrrmrcrmrcrcrmmrmmccmcrrccrrcmrcrmcrcrccrcmmcccmcrrmmmcrrcccrrmrmrrmcrmcmmcmmrmrrrmcmcrccmcmcrrrrmmrcrmrrmcrmmcrmrmcmrrmrmcmcrmrmmcrrrcrmmcmmrmmmrcccrrmmcrmrrcrmccrcmmmmrcrmmcmcmccmccmmmmmmmcmmmrmcmmmrccmmrmmmrcmmrmmmrmcmmrmmccmccmrccrmmrccrmmrmcmmrcrcmmcrrrmrmccmccrmcmrrrrmmmrrmrrcrccrmcmcmcrcmrcmccmrcmmcmmmcmcmrmcmmrrrcmmmmmrmrmccmcrrmmrmrcmcmrccmrrmmcccrcrcrccmcmcccmccmrrmrcmccrmmmcmrcrcmmcrrcmcrrmrrcmcrrcrmmcmmrcmccrrrcccmrcrmrcrccmrcmmmcmmmcrmmmccrmrrcrmrmcrmccmmmmmmmrmcccmrmrrcmmcmmrcrcmmcmcmcrmcrmmccmcmrmrcmcmcmcrmrmmmrrcccmmmmmcmmmrccmrcmmmcmrrccmrmrmmmmmcmcmmcmrmrcmmrmmmmmmmmmmmcmmmmmrcmmmrmmmcmmmcmmmcmcmmcmmmmmrcmrmmrmmcrmrmmcmmmmrccmmmmccrmcmcrmcmcmrmrrrrmmmccmccccmmrmmmmmrrrmcrmcrmrmmmmmmmmmmmrmmmmrcccmmmmmrmrmmmmccrmmrmrcmmmrcmmrcmmmrrcrrccmmrmmmcmmccmccmccmmccmmmcmrrrrmmmccrmrrrmcrmmcccmrmmmmmccmmmccrrmmmccrmrrrmrmrcmmmmmmmmcmmmmmcmccccmcmrrmmrmmmmmmmcmcmcmrmccrmmrmmcccmmmmmcmcrmmrmmmcmcmcmcrmmmcmmrmcmmmrrmmmmmmmmrmmmrmmmcrmmmmmrcmcmcmcmmmmmmmrmmrmcmrmmmrmmmmmmmmmmmrmmmmmcmmmmrmmmcmmmmmmmrmrmmmmmmmmcmmcmmcmmmrmrmmrmmmmcrrmmmmmcrmcmmrmmmrmcmcccrmmmcmmmcccmmrmmmmmcrcmrcmrcmrmmmmmmmmmmmcmmmmcmcmmmmmmcmrmmmmmmrmmrmccmmmcmmmcrmmmrcrrrmrmrmmmmrmmmmmmmmrmmmmrmmmrmrrcrmmmrccmrcrmrcmmmcmmrmmmmmcmmmmcmrrmmmcrrmrcrmrmcmmmmmmmmmrmmmmmcmrmrmmcmcrmmcmmmmmmmrmrmmmrmrmrmmrmmmcrmmmmmmmmcmmcmmmmmcmmmmrmmmmmmrmmmmmcrmmmmmmmmrmmmrmmmmrmmmmmrcmcmcmcmmmmmmmrmmcmmmcmmmcmmmmmmmmmmmcmmmmmcmmmmcmmmcmmmmmmmcmrmmmmmmmmmmmcmmcmmmcmrmmrmmmmmccmmmmmrrmmmmcmmmrmmmmrmcmmmmmmmmccmmrmmmmmmccmcmmcmmrmmmmmmmmmmmcmmmmrmmmmmmmmmmcmmmmmmrmmcmmrmmmmmmmrrmmmrrrcrmrmcmmmmcmmmmmmmmrmmmmcmmmcmccmrmmmcrmmrcrmrrmmmrmmcmmmmmmmmmmmmccmmmrccmcmcmcmcmmmmmmmmmrmmmmmmmcmcmmmmccmmrmmmmmmmrmrmmmrmcmcmmcmmmrcmmmmmmmmmmmrmmmmmmmmmmrmmmmmmcmmmmmrcmmmmmmmmcmmmrmmmmrmmmmmcrmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmcmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmrmmrmmmmmmcmmmmmrrmmmmmmmmcmmmmrmcmmmmmmmmccmmcmmmmmmrcmmmmmmmcmmmmmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmrmmcmmrmmmmmmmcrmmmcccmcmcmcmmmmmmmmmmmmmcmmmmmmmmcmcmmcmmmmrmmrmrmrcmmmcmmcmmmmmmmmmmmmrmmmmcmcmrmmmmmcmmmmmmmmmrmmmmmmmcmrmmmmrcmmcmmmmmmmcmrmmmcmmmmmmrmmmcmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmcmmmmmcmmmmmmmmmcmmmcmmmmcmmmmmccmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmcmmmmmmmmmmmmccmmmmmmmmrmmmmrmmmmmmmmmmcrmmmmmmmmmccmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmrmmrmmrmmmmmmmmrmmmmccmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmrmcmrrmmmcmmcmmmmmmmmmmmmrmmmmmmmmcmmmmmrmmmmmmmmmrmmmmmmmcmrmmmmcmmmrmmmmmmmmmcmmmcmmmmmmcmmmrmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmcmmmmmmmmmmmmmmmcmmmcmmmmrmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmrmmmmmmmmmmmmrrmmmmmmmmrmmmmrmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmrmmcmmcmmmmmmmmrmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmcmcmcrmmmrmmcmmmmmmmmmmmmrmmmmmmmmmmmmmmrmmmmmmmmmcmmmmmmmmmcmmmmrmmmcmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmcmmmmmmmmmmrmmmmmmcmmmmmmmmmmmmmmmcmmmmmmmmcmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmcrmmmmmmmmcmmmmcmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmrmmmmmmmmmmmmmmcmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmrmmmcmmcmmmmmmmmmmmmrmmmmmmmmmmmmmmrmmmmmmmmmrmmmmmmmmmmmmmmrmmmrmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmccmmmmmmmmrmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmcmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmrmmrmmmmmmmmmmmmrmmmmmmmmmmmmmmrmmmmmmmmmrmmmmmmmmmmmmmmcmmmcmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmcmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmrmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmcmmmmmmmmmmmmrmmmmmmmmmmmmmmrmmmmmmmmmrmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrmmmmmmrmmmmmmmmmmmmmmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmcmmcmmmmmmmmmmmmcmmmmmmmmmmmmmmrmmmmmmmmmcmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+   "per_second": {
+    "storm_sent": [
+     19,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     19,
+     20,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     21,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     20,
+     20,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     20,
+     20,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20,
+     20,
+     20,
+     21,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     20,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     20,
+     20,
+     20,
+     21,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     19,
+     20,
+     21,
+     19,
+     20,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     20,
+     20,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     20,
+     20,
+     21,
+     19,
+     20,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     19,
+     20,
+     20,
+     20,
+     20,
+     20,
+     21,
+     19,
+     20,
+     18,
+     22,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21
+    ],
+    "storm_reached_next": [
+     9,
+     9,
+     8,
+     13,
+     9,
+     8,
+     8,
+     9,
+     12,
+     12,
+     14,
+     8,
+     14,
+     13,
+     8,
+     10,
+     6,
+     12,
+     9,
+     8,
+     6,
+     12,
+     9,
+     12,
+     9,
+     8,
+     10,
+     12,
+     12,
+     10,
+     7,
+     15,
+     10,
+     11,
+     12,
+     12,
+     8,
+     7,
+     13,
+     9,
+     11,
+     10,
+     9,
+     8,
+     6,
+     7,
+     5,
+     10,
+     11,
+     14,
+     8,
+     8,
+     7,
+     13,
+     11,
+     13,
+     12,
+     13,
+     7,
+     8,
+     10,
+     8,
+     8,
+     5,
+     6,
+     7,
+     5,
+     10,
+     6,
+     7,
+     8,
+     4,
+     8,
+     10,
+     6,
+     10,
+     7,
+     6,
+     8,
+     5,
+     9,
+     8,
+     7,
+     7,
+     0,
+     4,
+     4,
+     6,
+     6,
+     9,
+     3,
+     6,
+     5,
+     5,
+     5,
+     9,
+     6,
+     5,
+     6,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     2,
+     2,
+     4,
+     4,
+     4,
+     6,
+     4,
+     4,
+     6,
+     3,
+     6,
+     3,
+     6,
+     3,
+     3,
+     2,
+     2,
+     5,
+     2,
+     3,
+     2,
+     2,
+     5,
+     3,
+     2,
+     4,
+     1,
+     2,
+     8,
+     5,
+     5,
+     3,
+     6,
+     3,
+     6,
+     1,
+     2,
+     4,
+     1,
+     1,
+     0,
+     1,
+     2,
+     3,
+     2,
+     1,
+     1,
+     3,
+     6,
+     1,
+     7,
+     1,
+     1,
+     1,
+     3,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     0,
+     2,
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     4,
+     1,
+     2,
+     2,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1,
+     2,
+     1,
+     0,
+     1,
+     3,
+     1,
+     0,
+     4,
+     1,
+     2,
+     2,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     2,
+     0,
+     1,
+     3,
+     2,
+     0,
+     1,
+     1,
+     1,
+     0,
+     2,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     2,
+     2,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 158,
+     "ok": 158,
+     "by_host": {
+      "client-a.test": {
+       "run": 80,
+       "ok": 80
+      },
+      "client-b.test": {
+       "run": 78,
+       "ok": 78
+      }
+     }
+    },
+    "form": {
+     "run": 157,
+     "ok": 157,
+     "by_host": {
+      "client-a.test": {
+       "run": 79,
+       "ok": 79
+      },
+      "client-b.test": {
+       "run": 78,
+       "ok": 78
+      }
+     }
+    },
+    "missing-page": {
+     "run": 157,
+     "ok": 157,
+     "by_host": {
+      "client-a.test": {
+       "run": 78,
+       "ok": 78
+      },
+      "client-b.test": {
+       "run": 79,
+       "ok": 79
+      }
+     }
+    },
+    "well-known": {
+     "run": 159,
+     "ok": 159,
+     "by_host": {
+      "client-a.test": {
+       "run": 80,
+       "ok": 80
+      },
+      "client-b.test": {
+       "run": 79,
+       "ok": 79
+      }
+     }
+    },
+    "broken-images": {
+     "run": 156,
+     "ok": 156,
+     "by_host": {
+      "client-a.test": {
+       "run": 77,
+       "ok": 77
+      },
+      "client-b.test": {
+       "run": 79,
+       "ok": 79
+      }
+     }
+    },
+    "shared-address": {
+     "run": 375,
+     "ok": 375,
+     "by_host": {
+      "client-a.test": {
+       "run": 188,
+       "ok": 188
+      },
+      "client-b.test": {
+       "run": 187,
+       "ok": 187
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 52,
+     "ok": 52,
+     "by_host": {
+      "client-a.test": {
+       "run": 26,
+       "ok": 26
+      },
+      "client-b.test": {
+       "run": 26,
+       "ok": 26
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 1214,
+    "ok": 1214
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 1309,
+    "refused_after_requests": 48,
+    "refused_after_seconds": 16.6
+   },
+   "forged_xff": {
+    "sent": 310,
+    "logged": 310,
+    "kept_real_address": 310,
+    "given_crawler_exemption": 0
+   },
+   "ban": {
+    "addresses": 400,
+    "banned": 390,
+    "median_seconds": 100.0,
+    "p90_seconds": 200.0
+   },
+   "legit_requests": {
+    "sent": 6406,
+    "refused_or_limited": 0
+   }
+  },
+  {
+   "run": "observe-100",
+   "variant": "observe",
+   "spread": 100,
+   "rate": 20.0,
+   "duration": 90.0,
+   "storm": {
+    "sent": 1800,
+    "reached_next": 1800
+   },
+   "known_families": {
+    "sent": 880,
+    "reached_next": 880
+   },
+   "random_families": {
+    "sent": 920,
+    "reached_next": 920
+   },
+   "families": {
+    "unknown-host": {
+     "sent": 277,
+     "reached_next": 277,
+     "answers": {
+      "404": 277
+     }
+    },
+    "known-probe": {
+     "sent": 603,
+     "reached_next": 603,
+     "answers": {
+      "404": 603
+     }
+    },
+    "random-route": {
+     "sent": 294,
+     "reached_next": 294,
+     "answers": {
+      "404": 294
+     }
+    },
+    "random-word": {
+     "sent": 313,
+     "reached_next": 313,
+     "answers": {
+      "404": 313
+     }
+    },
+    "random-file": {
+     "sent": 313,
+     "reached_next": 313,
+     "answers": {
+      "404": 313
+     }
+    }
+   },
+   "sequence": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+   "per_second": {
+    "storm_sent": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20
+    ],
+    "storm_reached_next": [
+     20,
+     17,
+     23,
+     20,
+     15,
+     25,
+     19,
+     21,
+     19,
+     21,
+     19,
+     20,
+     20,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     18,
+     22,
+     20,
+     20,
+     19,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     20,
+     19,
+     21,
+     19,
+     21,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     20,
+     20,
+     20,
+     19,
+     20,
+     21,
+     19,
+     21,
+     20,
+     20,
+     19,
+     21,
+     19,
+     20,
+     21,
+     19,
+     21,
+     19,
+     20,
+     20,
+     20
+    ]
+   },
+   "legit": {
+    "navigation": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "form": {
+     "run": 49,
+     "ok": 49,
+     "by_host": {
+      "client-a.test": {
+       "run": 25,
+       "ok": 25
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "missing-page": {
+     "run": 48,
+     "ok": 48,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "well-known": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 23,
+       "ok": 23
+      },
+      "client-b.test": {
+       "run": 24,
+       "ok": 24
+      }
+     }
+    },
+    "broken-images": {
+     "run": 47,
+     "ok": 47,
+     "by_host": {
+      "client-a.test": {
+       "run": 24,
+       "ok": 24
+      },
+      "client-b.test": {
+       "run": 23,
+       "ok": 23
+      }
+     }
+    },
+    "shared-address": {
+     "run": 108,
+     "ok": 108,
+     "by_host": {
+      "client-a.test": {
+       "run": 53,
+       "ok": 53
+      },
+      "client-b.test": {
+       "run": 55,
+       "ok": 55
+      }
+     }
+    },
+    "verified-crawler": {
+     "run": 14,
+     "ok": 14,
+     "by_host": {
+      "client-a.test": {
+       "run": 7,
+       "ok": 7
+      },
+      "client-b.test": {
+       "run": 7,
+       "ok": 7
+      }
+     }
+    }
+   },
+   "legit_total": {
+    "run": 360,
+    "ok": 360
+   },
+   "legit_failed_steps": {},
+   "fake_crawler": {
+    "requests": 357,
+    "refused_after_requests": null,
+    "refused_after_seconds": null
+   },
+   "forged_xff": {
+    "sent": 92,
+    "logged": 92,
+    "kept_real_address": 92,
+    "given_crawler_exemption": 0
+   },
+   "ban": {
+    "addresses": 100,
+    "banned": 99,
+    "median_seconds": 20.0,
+    "p90_seconds": 45.0,
+    "note": "observe mode refuses nothing: \"banned\" here means \"would have been refused\"",
+    "would_refuse_signatures": 691
+   },
+   "legit_requests": {
+    "sent": 1857,
+    "refused_or_limited": 0
+   }
+  }
+ ],
+ "versions": {
+  "nginx": "1.31.10",
+  "njs": "1.0.2",
+  "node": "v22.21.1",
+  "next": "16.5.1",
+  "react": "19.3.1",
+  "python_replay": "3.13.18",
+  "app_container": {
+   "cpus": 1.0,
+   "memory": "768m",
+   "next_mode": "next build + next start (production)"
+  },
+  "edge_container": {
+   "cpus": 1.0,
+   "memory": "256m",
+   "worker_processes": 2
+  },
+  "docker_vm": {
+   "cpus": 4,
+   "memory_bytes": 4095127552
+  }
+ },
+ "verifier_tests": {
+  "cases": [
+   {
+    "case": "genuine Googlebot",
+    "address": "66.249.66.1",
+    "accepted": true,
+    "expected": true,
+    "pass": true,
+    "why": "66.249.66.1 -> crawl-66-249-66-1.googlebot.com -> 66.249.66.1"
+   },
+   {
+    "case": "Googlebot user agent, address with no reverse name",
+    "address": "203.0.113.9",
+    "accepted": false,
+    "expected": false,
+    "pass": true,
+    "why": "no reverse DNS name"
+   },
+   {
+    "case": "reverse name outside Google",
+    "address": "203.0.113.10",
+    "accepted": false,
+    "expected": false,
+    "pass": true,
+    "why": "reverse name host-10.example.net is not under googlebot.com or google.com"
+   },
+   {
+    "case": "reverse name forged to look like Google, forward lookup disagrees",
+    "address": "203.0.113.11",
+    "accepted": false,
+    "expected": false,
+    "pass": true,
+    "why": "forward lookup of crawl-66-249-66-1.googlebot.com does not return 203.0.113.11"
+   },
+   {
+    "case": "look-alike domain (googlebot.com.example.net)",
+    "address": "203.0.113.12",
+    "accepted": false,
+    "expected": false,
+    "pass": true,
+    "why": "reverse name crawl.googlebot.com.example.net is not under googlebot.com or google.com"
+   },
+   {
+    "case": "look-alike domain (fakegooglebot.com)",
+    "address": "203.0.113.13",
+    "accepted": false,
+    "expected": false,
+    "pass": true,
+    "why": "reverse name crawl.fakegooglebot.com is not under googlebot.com or google.com"
+   }
+  ],
+  "passed": 6,
+  "total": 6
+ }
+}

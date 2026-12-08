@@ -1,0 +1,42 @@
+# Known probe families used by the bench. Generic paths of the kind every public site receives,
+# one per line. The bench draws from this list at random; the Nginx rules never list these exact paths,
+# they match families (see nginx/common/probe-signatures.conf).
+/.git/config
+/.git/HEAD
+/.aws/credentials
+/.DS_Store
+/.vscode/settings.json
+/.idea/workspace.xml
+/.htpasswd
+/.ssh/id_rsa
+/.npmrc
+/.docker/config.json
+/wp-login.php
+/wp-admin/install.php
+/xmlrpc.php
+/phpinfo.php
+/info.php
+/admin.php
+/index.php?s=/index/think
+/cgi-bin/luci
+/phpmyadmin/index.php
+/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+/actuator/env
+/server-status
+/backup.sql
+/db.sqlite
+/dump.sql
+/config.yml
+/settings.ini
+/web.config.bak
+/database.yml
+/credentials.json.bak
+/backup.zip
+/www.tar.gz
+/site.rar
+/admin/config.php
+/login.aspx
+/default.asp
+/server.key
+/hnap1
+/boaform/admin/formLogin
